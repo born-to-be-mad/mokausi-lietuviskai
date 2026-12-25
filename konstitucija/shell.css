@@ -15,6 +15,7 @@ body { display: flex; flex-direction: column; height: 100vh; height: 100dvh; ove
 .shell-foot .foot { max-width: 1180px; margin: 0 auto; padding: 6px 16px max(6px, env(safe-area-inset-bottom)); color: var(--muted); font-size: .8rem; }
 .shell-foot a { color: var(--accent); }
 .shell-foot .linkbtn .ru { color: var(--muted); }
+@media print { .shell-foot .star { display: none; } }
 .shell-main { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior-y: contain; padding-top: 14px; }
 .shell-main:focus { outline: none; }
 .note { max-width: 980px; margin: 18px auto 22px; padding: 0 16px; color: var(--muted); font-size: .8rem; }
