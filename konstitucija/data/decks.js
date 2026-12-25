@@ -13325,7 +13325,8 @@ window.KONST = {
     "независимой демократической республикой",
     "независимой демократической федерацией",
     "демократической конституционной монархией"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "e6836e57",
@@ -13523,7 +13524,8 @@ window.KONST = {
     "белый Витис на красном поле",
     "Столпы Гедимина на красном поле",
     "белый Витис на синем поле"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "97cd743f",
@@ -13541,7 +13543,8 @@ window.KONST = {
     "зелёный",
     "синий",
     "белый"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "f51d9da7",
@@ -13598,6 +13601,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "c2664f81",
+   "sk": 1,
+   "art": "5",
+   "artsk": "I",
+   "q": "Kam tarnauja valdžios įstaigos?",
+   "qru": "Кому служат учреждения власти?",
+   "opts": [
+    "žmonėms",
+    "Vyriausybei",
+    "politinėms partijoms"
+   ],
+   "optsru": [
+    "людям",
+    "Правительству",
+    "политическим партиям"
+   ]
+  },
+  {
    "id": "22919a6d",
    "sk": 1,
    "art": "6",
@@ -13613,6 +13634,42 @@ window.KONST = {
     "на Конституцию",
     "только на постановления Сейма",
     "только на решения самоуправления"
+   ]
+  },
+  {
+   "id": "98279bed",
+   "sk": 1,
+   "art": "7",
+   "artsk": "I",
+   "q": "Ar įstatymo nežinojimas atleidžia nuo atsakomybės?",
+   "qru": "Освобождает ли незнание закона от ответственности?",
+   "opts": [
+    "ne, neatleidžia",
+    "taip, jei pažeidimas pirmas",
+    "taip, jei įstatymas naujas"
+   ],
+   "optsru": [
+    "нет, не освобождает",
+    "да, если нарушение первое",
+    "да, если закон новый"
+   ]
+  },
+  {
+   "id": "2ccb4eea",
+   "sk": 1,
+   "art": "7",
+   "artsk": "I",
+   "q": "Ar galioja įstatymas, priešingas Konstitucijai?",
+   "qru": "Действует ли закон, противоречащий Конституции?",
+   "opts": [
+    "ne, negalioja",
+    "taip, jei jį priėmė Seimas",
+    "taip, vienerius metus"
+   ],
+   "optsru": [
+    "нет, не действует",
+    "да, если его принял Сейм",
+    "да, в течение одного года"
    ]
   },
   {
@@ -13634,6 +13691,42 @@ window.KONST = {
    ]
   },
   {
+   "id": "03a1b75f",
+   "sk": 1,
+   "art": "9",
+   "artsk": "I",
+   "q": "Kaip sprendžiami svarbiausi Valstybės bei Tautos gyvenimo klausimai?",
+   "qru": "Как решаются важнейшие вопросы жизни Государства и Народа?",
+   "opts": [
+    "referendumu",
+    "Vyriausybės nutarimu",
+    "Respublikos Prezidento dekretu"
+   ],
+   "optsru": [
+    "референдумом",
+    "постановлением Правительства",
+    "декретом Президента Республики"
+   ]
+  },
+  {
+   "id": "a53ecba5",
+   "sk": 1,
+   "art": "9",
+   "artsk": "I",
+   "q": "Kas skelbia referendumą įstatymo nustatytais atvejais?",
+   "qru": "Кто объявляет референдум в установленных законом случаях?",
+   "opts": [
+    "Seimas",
+    "Respublikos Prezidentas",
+    "Vyriausybė"
+   ],
+   "optsru": [
+    "Сейм",
+    "Президент Республики",
+    "Правительство"
+   ]
+  },
+  {
    "id": "a0e01229",
    "sk": 1,
    "art": "11",
@@ -13652,6 +13745,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "4a9056ed",
+   "sk": 1,
+   "art": "12",
+   "artsk": "I",
+   "q": "Ar Lietuvos pilietis gali kartu būti ir kitos valstybės pilietis?",
+   "qru": "Может ли гражданин Литвы быть одновременно и гражданином другого государства?",
+   "opts": [
+    "tik atskirais įstatymo numatytais atvejais",
+    "taip, jei abi valstybės yra Europos Sąjungos narės",
+    "ne, tai draudžiama be jokių išimčių"
+   ],
+   "optsru": [
+    "только в отдельных случаях, предусмотренных законом",
+    "да, если оба государства – члены Европейского союза",
+    "нет, это запрещено без всяких исключений"
+   ]
+  },
+  {
    "id": "f6c2109e",
    "sk": 1,
    "art": "13",
@@ -13667,6 +13778,24 @@ window.KONST = {
     "нет, если международный договор не устанавливает иное",
     "да, если об этом просит другое государство",
     "да, но только постановлением Правительства"
+   ]
+  },
+  {
+   "id": "e495f4e5",
+   "sk": 1,
+   "art": "13",
+   "artsk": "I",
+   "q": "Ar Lietuvos valstybė globoja savo piliečius užsienyje?",
+   "qru": "Опекает ли Литовское государство своих граждан за границей?",
+   "opts": [
+    "taip, globoja",
+    "ne, tik Lietuvoje",
+    "tik diplomatus"
+   ],
+   "optsru": [
+    "да, опекает",
+    "нет, только в Литве",
+    "только дипломатов"
    ]
   },
   {
@@ -13739,6 +13868,24 @@ window.KONST = {
     "нет",
     "да, если разрешает врач",
     "да, в государственных больницах"
+   ]
+  },
+  {
+   "id": "22566649",
+   "sk": 2,
+   "art": "21",
+   "artsk": "II",
+   "q": "Ką Konstitucija draudžia daryti su žmogumi?",
+   "qru": "Что Конституция запрещает делать с человеком?",
+   "opts": [
+    "kankinti, žaloti ir žeminti jo orumą",
+    "tikrinti jo asmens dokumentus gatvėje",
+    "kviesti jį duoti parodymus teisme"
+   ],
+   "optsru": [
+    "пытать, калечить и унижать его достоинство",
+    "проверять его документы на улице",
+    "вызывать его давать показания в суде"
    ]
   },
   {
@@ -13976,6 +14123,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "12aeab44",
+   "sk": 2,
+   "art": "22",
+   "artsk": "II",
+   "q": "Kas Konstitucijoje pasakyta apie asmens susirašinėjimą ir pokalbius telefonu?",
+   "qru": "Что сказано в Конституции о переписке и телефонных разговорах человека?",
+   "opts": [
+    "jie neliečiami",
+    "juos gali tikrinti darbdavys",
+    "juos laisvai tikrina policija"
+   ],
+   "optsru": [
+    "они неприкосновенны",
+    "их может проверять работодатель",
+    "их свободно проверяет полиция"
+   ]
+  },
+  {
    "id": "d7528172",
    "sk": 2,
    "art": "23",
@@ -14045,6 +14210,96 @@ window.KONST = {
     "Конституцию и законы, не стеснять права других",
     "только программу своей партии",
     "только правила, установленные самоуправлением"
+   ]
+  },
+  {
+   "id": "aa3c3ea0",
+   "sk": 2,
+   "art": "29",
+   "artsk": "II",
+   "q": "Kokiu pagrindu negalima varžyti žmogaus teisių ar teikti jam privilegijų?",
+   "qru": "На каком основании нельзя ограничивать права человека или давать ему привилегии?",
+   "opts": [
+    "lyties, tautybės, kalbos ar tikėjimo",
+    "teismo nuosprendžio už nusikaltimą",
+    "nesumokėtų mokesčių ar baudų"
+   ],
+   "optsru": [
+    "пола, национальности, языка или веры",
+    "приговора суда за преступление",
+    "неуплаченных налогов или штрафов"
+   ]
+  },
+  {
+   "id": "bd22fa3c",
+   "sk": 2,
+   "art": "31",
+   "artsk": "II",
+   "q": "Nuo kada įtariamajam garantuojama teisė turėti advokatą?",
+   "qru": "С какого момента подозреваемому гарантируется право иметь адвоката?",
+   "opts": [
+    "nuo sulaikymo arba pirmosios apklausos",
+    "nuo pirmojo teismo posėdžio dienos",
+    "nuo teismo nuosprendžio paskelbimo"
+   ],
+   "optsru": [
+    "с задержания или первого допроса",
+    "со дня первого судебного заседания",
+    "с оглашения приговора суда"
+   ]
+  },
+  {
+   "id": "9153258b",
+   "sk": 2,
+   "art": "33",
+   "artsk": "II",
+   "q": "Ar piliečiai gali kritikuoti valstybės įstaigų ar pareigūnų darbą?",
+   "qru": "Могут ли граждане критиковать работу государственных учреждений или должностных лиц?",
+   "opts": [
+    "taip, ir apskųsti jų sprendimus",
+    "taip, bet tik per politinę partiją",
+    "ne, už tai baudžiama"
+   ],
+   "optsru": [
+    "да, и обжаловать их решения",
+    "да, но только через политическую партию",
+    "нет, за это наказывают"
+   ]
+  },
+  {
+   "id": "e6f7a9c2",
+   "sk": 2,
+   "art": "34",
+   "artsk": "II",
+   "q": "Kas nedalyvauja rinkimuose?",
+   "qru": "Кто не участвует в выборах?",
+   "opts": [
+    "teismo pripažinti neveiksniais piliečiai",
+    "vyresni kaip 80 metų piliečiai",
+    "užsienyje gyvenantys piliečiai"
+   ],
+   "optsru": [
+    "граждане, признанные судом недееспособными",
+    "граждане старше 80 лет",
+    "граждане, живущие за границей"
+   ]
+  },
+  {
+   "id": "6bb107a5",
+   "sk": 2,
+   "art": "35",
+   "artsk": "II",
+   "q": "Į ką piliečiai gali laisvai vienytis?",
+   "qru": "Во что граждане могут свободно объединяться?",
+   "opts": [
+    "į bendrijas, partijas ar asociacijas",
+    "į profesines sąjungas, bet ne į partijas",
+    "į bendrijas, jei leidžia savivaldybė"
+   ],
+   "optsru": [
+    "в сообщества, партии или ассоциации",
+    "в профсоюзы, но не в партии",
+    "в сообщества, если разрешает самоуправление"
    ]
   },
   {
@@ -14261,7 +14516,8 @@ window.KONST = {
     "да, признаёт",
     "признаёт только частично",
     "нет, не признаёт"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "41245d65",
@@ -14279,6 +14535,24 @@ window.KONST = {
     "равны",
     "права мужа больше",
     "зависят от доходов"
+   ]
+  },
+  {
+   "id": "14706344",
+   "sk": 3,
+   "art": "38",
+   "artsk": "III",
+   "q": "Iki kada tėvai privalo išlaikyti savo vaikus?",
+   "qru": "До какого времени родители обязаны содержать своих детей?",
+   "opts": [
+    "iki pilnametystės",
+    "iki mokyklos baigimo",
+    "iki vaikų santuokos"
+   ],
+   "optsru": [
+    "до совершеннолетия",
+    "до окончания школы",
+    "до вступления детей в брак"
    ]
   },
   {
@@ -14354,6 +14628,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "c67aafc9",
+   "sk": 3,
+   "art": "41",
+   "artsk": "III",
+   "q": "Kur mokymas yra nemokamas?",
+   "qru": "Где обучение бесплатное?",
+   "opts": [
+    "valstybinėse ir savivaldybių mokyklose",
+    "visose privačiose mokyklose ir kursuose",
+    "visuose universitetuose ir kolegijose"
+   ],
+   "optsru": [
+    "в государственных школах и школах самоуправлений",
+    "во всех частных школах и на курсах",
+    "во всех университетах и колледжах"
+   ]
+  },
+  {
    "id": "4327d7bc",
    "sk": 3,
    "art": "42",
@@ -14390,6 +14682,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "c7bff62e",
+   "sk": 3,
+   "art": "43",
+   "artsk": "III",
+   "q": "Pagal ką tvarkosi bažnyčios ir religinės organizacijos?",
+   "qru": "По каким правилам живут церкви и религиозные организации?",
+   "opts": [
+    "pagal savus kanonus ir statutus",
+    "pagal Vyriausybės nutarimus",
+    "pagal savivaldybės tarybos sprendimus"
+   ],
+   "optsru": [
+    "по своим канонам и уставам",
+    "по постановлениям Правительства",
+    "по решениям совета самоуправления"
+   ]
+  },
+  {
    "id": "88094b0b",
    "sk": 3,
    "art": "44",
@@ -14405,6 +14715,24 @@ window.KONST = {
     "нет, никто не может",
     "да, государство",
     "да, крупнейшая политическая партия"
+   ]
+  },
+  {
+   "id": "f0334319",
+   "sk": 3,
+   "art": "45",
+   "artsk": "III",
+   "q": "Ar valstybė remia tautines bendrijas?",
+   "qru": "Поддерживает ли государство национальные сообщества?",
+   "opts": [
+    "taip, teikia joms paramą",
+    "ne, jos gyvena iš savo lėšų",
+    "ne, tai daro kitos valstybės"
+   ],
+   "optsru": [
+    "да, оказывает им поддержку",
+    "нет, они живут на свои средства",
+    "нет, это делают другие государства"
    ]
   },
   {
@@ -14444,6 +14772,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "a7925206",
+   "sk": 4,
+   "art": "46",
+   "artsk": "IV",
+   "q": "Kieno interesus ūkyje gina valstybė?",
+   "qru": "Чьи интересы в хозяйстве защищает государство?",
+   "opts": [
+    "vartotojo",
+    "monopolijų",
+    "užsienio bankų"
+   ],
+   "optsru": [
+    "потребителя",
+    "монополий",
+    "иностранных банков"
+   ]
+  },
+  {
    "id": "77de0c05",
    "sk": 4,
    "art": "47",
@@ -14477,6 +14823,42 @@ window.KONST = {
     "нет, он запрещён",
     "да",
     "да, для иностранцев"
+   ]
+  },
+  {
+   "id": "79ee3bdc",
+   "sk": 4,
+   "art": "48",
+   "artsk": "IV",
+   "q": "Kaip žmogus gali pasirinkti darbą ir verslą?",
+   "qru": "Как человек может выбирать работу и бизнес?",
+   "opts": [
+    "laisvai",
+    "pagal Vyriausybės planą",
+    "gavęs savivaldybės leidimą"
+   ],
+   "optsru": [
+    "свободно",
+    "по плану Правительства",
+    "получив разрешение самоуправления"
+   ]
+  },
+  {
+   "id": "3e7e1538",
+   "sk": 4,
+   "art": "48",
+   "artsk": "IV",
+   "q": "Kas nelaikoma priverčiamuoju darbu?",
+   "qru": "Что не считается принудительным трудом?",
+   "opts": [
+    "tarnyba kariuomenėje",
+    "darbas be žmogaus sutikimo",
+    "darbas be atlyginimo ir poilsio"
+   ],
+   "optsru": [
+    "служба в армии",
+    "работа без согласия человека",
+    "работа без оплаты и отдыха"
    ]
   },
   {
@@ -14570,6 +14952,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "89ea0657",
+   "sk": 4,
+   "art": "53",
+   "artsk": "IV",
+   "q": "Kas rūpinasi žmonių sveikata ir laiduoja medicinos pagalbą susirgus?",
+   "qru": "Кто заботится о здоровье людей и гарантирует медицинскую помощь при болезни?",
+   "opts": [
+    "valstybė",
+    "darbdavys",
+    "draudimo bendrovės"
+   ],
+   "optsru": [
+    "государство",
+    "работодатель",
+    "страховые компании"
+   ]
+  },
+  {
    "id": "1d38e418",
    "sk": 4,
    "art": "54",
@@ -14657,6 +15057,25 @@ window.KONST = {
     "не менее 21",
     "не менее 25",
     "не менее 18"
+   ],
+   "real": 1
+  },
+  {
+   "id": "e7083b34",
+   "sk": 5,
+   "art": "56",
+   "artsk": "V",
+   "q": "Kas negali būti renkamas Seimo nariu?",
+   "qru": "Кто не может быть избран членом Сейма?",
+   "opts": [
+    "asmuo, nebaigęs atlikti teismo paskirtos bausmės",
+    "asmuo, neturintis aukštojo mokslo diplomo",
+    "asmuo, nepriklausantis jokiai politinei partijai"
+   ],
+   "optsru": [
+    "лицо, не отбывшее назначенное судом наказание",
+    "лицо без диплома о высшем образовании",
+    "лицо, не состоящее ни в одной политической партии"
    ]
   },
   {
@@ -14858,6 +15277,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "94e6cf62",
+   "sk": 5,
+   "art": "58",
+   "artsk": "V",
+   "q": "Per kiek laiko po sprendimo turi būti surengti pirmalaikiai Seimo rinkimai?",
+   "qru": "В течение какого времени после решения должны быть проведены досрочные выборы в Сейм?",
+   "opts": [
+    "ne vėliau kaip per 3 mėnesius",
+    "ne vėliau kaip per 1 mėnesį",
+    "ne vėliau kaip per 6 mėnesius"
+   ],
+   "optsru": [
+    "не позднее чем через 3 месяца",
+    "не позднее чем через 1 месяц",
+    "не позднее чем через 6 месяцев"
+   ]
+  },
+  {
    "id": "deb139b8",
    "sk": 5,
    "art": "59",
@@ -14873,6 +15310,24 @@ window.KONST = {
     "когда в Сейме присягает на верность Литве",
     "когда объявлены результаты выборов",
     "когда его утверждает Президент Республики"
+   ]
+  },
+  {
+   "id": "79a3b399",
+   "sk": 5,
+   "art": "59",
+   "artsk": "V",
+   "q": "Kuo vadovaujasi Seimo nariai, eidami pareigas?",
+   "qru": "Чем руководствуются члены Сейма при исполнении обязанностей?",
+   "opts": [
+    "Konstitucija, valstybės interesais ir savo sąžine",
+    "savo partijos nurodymais ir rinkimų programa",
+    "Vyriausybės nutarimais ir ministrų įsakymais"
+   ],
+   "optsru": [
+    "Конституцией, интересами государства и своей совестью",
+    "указаниями своей партии и предвыборной программой",
+    "постановлениями Правительства и приказами министров"
    ]
   },
   {
@@ -14894,6 +15349,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "3c2d1308",
+   "sk": 5,
+   "art": "60",
+   "artsk": "V",
+   "q": "Iš kokių lėšų atlyginamas Seimo nario darbas?",
+   "qru": "Из каких средств оплачивается работа члена Сейма?",
+   "opts": [
+    "iš valstybės biudžeto",
+    "iš politinės partijos lėšų",
+    "iš savivaldybės biudžeto"
+   ],
+   "optsru": [
+    "из государственного бюджета",
+    "из средств политической партии",
+    "из бюджета самоуправления"
+   ]
+  },
+  {
    "id": "ca26a989",
    "sk": 5,
    "art": "61",
@@ -14909,6 +15382,24 @@ window.KONST = {
     "не менее 1/5 членов Сейма",
     "не менее 1/3 членов Сейма",
     "только Председатель Сейма с заместителями"
+   ]
+  },
+  {
+   "id": "9f5d5ad5",
+   "sk": 5,
+   "art": "62",
+   "artsk": "V",
+   "q": "Už ką Seimo narys negali būti persekiojamas?",
+   "qru": "За что нельзя преследовать члена Сейма?",
+   "opts": [
+    "už balsavimus ar kalbas Seime",
+    "už asmens įžeidimą ar šmeižtą",
+    "už mokesčių nemokėjimą"
+   ],
+   "optsru": [
+    "за голосования или речи в Сейме",
+    "за оскорбление или клевету",
+    "за неуплату налогов"
    ]
   },
   {
@@ -14930,6 +15421,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "599f2817",
+   "sk": 5,
+   "art": "64",
+   "artsk": "V",
+   "q": "Kas šaukia neeilinę Seimo sesiją, kai tai siūlo ne mažiau kaip trečdalis Seimo narių?",
+   "qru": "Кто созывает внеочередную сессию Сейма, когда это предлагает не менее трети членов Сейма?",
+   "opts": [
+    "Seimo Pirmininkas",
+    "Ministras Pirmininkas",
+    "Konstitucinis Teismas"
+   ],
+   "optsru": [
+    "Председатель Сейма",
+    "Премьер-министр",
+    "Конституционный суд"
+   ]
+  },
+  {
    "id": "955b1ca1",
    "sk": 5,
    "art": "65",
@@ -14945,6 +15454,96 @@ window.KONST = {
     "не позднее чем через 15 дней",
     "не позднее чем через 30 дней",
     "не позднее чем через 3 месяца"
+   ]
+  },
+  {
+   "id": "98830a22",
+   "sk": 5,
+   "art": "66",
+   "artsk": "V",
+   "q": "Kas pradeda pirmąjį po rinkimų Seimo posėdį?",
+   "qru": "Кто открывает первое после выборов заседание Сейма?",
+   "opts": [
+    "vyriausias pagal amžių Seimo narys",
+    "jauniausias pagal amžių Seimo narys",
+    "ankstesnio Seimo Pirmininkas"
+   ],
+   "optsru": [
+    "старший по возрасту член Сейма",
+    "младший по возрасту член Сейма",
+    "Председатель прежнего Сейма"
+   ]
+  },
+  {
+   "id": "8825df26",
+   "sk": 5,
+   "art": "67",
+   "artsk": "V",
+   "q": "Kas leidžia įstatymus Lietuvoje?",
+   "qru": "Кто издаёт законы в Литве?",
+   "opts": [
+    "Seimas",
+    "Vyriausybė",
+    "Respublikos Prezidentas"
+   ],
+   "optsru": [
+    "Сейм",
+    "Правительство",
+    "Президент Республики"
+   ]
+  },
+  {
+   "id": "06c8d551",
+   "sk": 5,
+   "art": "67",
+   "artsk": "V",
+   "q": "Kas leidžia amnestijos aktus?",
+   "qru": "Кто издаёт акты об амнистии?",
+   "opts": [
+    "Seimas",
+    "Respublikos Prezidentas",
+    "Aukščiausiasis Teismas"
+   ],
+   "optsru": [
+    "Сейм",
+    "Президент Республики",
+    "Верховный суд"
+   ]
+  },
+  {
+   "id": "c551b08f",
+   "sk": 5,
+   "art": "68",
+   "artsk": "V",
+   "q": "Kas turi įstatymų leidybos iniciatyvos teisę Seime?",
+   "qru": "Кому принадлежит право законодательной инициативы в Сейме?",
+   "opts": [
+    "Seimo nariai, Respublikos Prezidentas ir Vyriausybė",
+    "Konstitucinis Teismas, prokurorai ir teisėjai",
+    "ministerijos, savivaldybės ir politinės partijos"
+   ],
+   "optsru": [
+    "членам Сейма, Президенту Республики и Правительству",
+    "Конституционному суду, прокурорам и судьям",
+    "министерствам, самоуправлениям и политическим партиям"
+   ]
+  },
+  {
+   "id": "ff7f0338",
+   "sk": 5,
+   "art": "69",
+   "artsk": "V",
+   "q": "Ar įstatymų nuostatos gali būti priimamos referendumu?",
+   "qru": "Могут ли положения законов приниматься на референдуме?",
+   "opts": [
+    "taip, gali",
+    "ne, tik Seimo posėdyje",
+    "ne, tik Vyriausybės posėdyje"
+   ],
+   "optsru": [
+    "да, могут",
+    "нет, только на заседании Сейма",
+    "нет, только на заседании Правительства"
    ]
   },
   {
@@ -14981,6 +15580,24 @@ window.KONST = {
     "не позднее чем через 10 дней",
     "не позднее чем через 30 дней",
     "не позднее чем через 3 дня"
+   ]
+  },
+  {
+   "id": "31e8a20e",
+   "sk": 5,
+   "art": "71",
+   "artsk": "V",
+   "q": "Per kiek dienų Respublikos Prezidentas turi pasirašyti referendumu priimtą įstatymą?",
+   "qru": "В течение скольких дней Президент Республики должен подписать закон, принятый на референдуме?",
+   "opts": [
+    "ne vėliau kaip per 5 dienas",
+    "ne vėliau kaip per 10 dienų",
+    "ne vėliau kaip per 15 dienų"
+   ],
+   "optsru": [
+    "не позднее чем через 5 дней",
+    "не позднее чем через 10 дней",
+    "не позднее чем через 15 дней"
    ]
   },
   {
@@ -15056,6 +15673,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "4681695d",
+   "sk": 6,
+   "art": "77",
+   "artsk": "VI",
+   "q": "Kam atstovauja Respublikos Prezidentas?",
+   "qru": "Кого представляет Президент Республики?",
+   "opts": [
+    "Lietuvos valstybei",
+    "jį iškėlusiai partijai",
+    "už jį balsavusiems rinkėjams"
+   ],
+   "optsru": [
+    "Литовское государство",
+    "выдвинувшую его партию",
+    "голосовавших за него избирателей"
+   ]
+  },
+  {
    "id": "accd5d5e",
    "sk": 6,
    "art": "78",
@@ -15089,7 +15724,8 @@ window.KONST = {
     "не менее 40",
     "не менее 50",
     "не менее 25"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "3c9fdf98",
@@ -15161,7 +15797,8 @@ window.KONST = {
     "число не ограничено",
     "не более 5",
     "не более 10"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "53108768",
@@ -15182,7 +15819,7 @@ window.KONST = {
    ]
   },
   {
-   "id": "0f6c5a96",
+   "id": "883a46b9",
    "sk": 6,
    "art": "84",
    "artsk": "VI",
@@ -15197,7 +15834,8 @@ window.KONST = {
     "Президент Республики",
     "Сейм",
     "Правительство"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "ff5fba0d",
@@ -15308,6 +15946,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "574362f6",
+   "sk": 6,
+   "art": "83",
+   "artsk": "VI",
+   "q": "Ar Respublikos Prezidentas gali kartu būti Seimo nariu?",
+   "qru": "Может ли Президент Республики одновременно быть членом Сейма?",
+   "opts": [
+    "ne, negali",
+    "taip, jei pritaria Seimas",
+    "taip, jei buvo išrinktas į Seimą"
+   ],
+   "optsru": [
+    "нет, не может",
+    "да, если согласен Сейм",
+    "да, если был избран в Сейм"
+   ]
+  },
+  {
    "id": "6c50df7b",
    "sk": 6,
    "art": "84",
@@ -15341,6 +15997,60 @@ window.KONST = {
     "Президент Республики",
     "Сейм тайным голосованием",
     "Премьер-министр"
+   ]
+  },
+  {
+   "id": "c445219d",
+   "sk": 6,
+   "art": "84",
+   "artsk": "VI",
+   "q": "Kur Respublikos Prezidentas daro metinius pranešimus apie padėtį Lietuvoje?",
+   "qru": "Где Президент Республики выступает с ежегодными докладами о положении в Литве?",
+   "opts": [
+    "Seime",
+    "Vyriausybėje",
+    "Konstituciniame Teisme"
+   ],
+   "optsru": [
+    "в Сейме",
+    "в Правительстве",
+    "в Конституционном суде"
+   ]
+  },
+  {
+   "id": "19da1469",
+   "sk": 6,
+   "art": "84",
+   "artsk": "VI",
+   "q": "Kas skelbia eilinius Seimo rinkimus?",
+   "qru": "Кто объявляет очередные выборы в Сейм?",
+   "opts": [
+    "Respublikos Prezidentas",
+    "Seimo Pirmininkas",
+    "Vyriausioji rinkimų komisija"
+   ],
+   "optsru": [
+    "Президент Республики",
+    "Председатель Сейма",
+    "Главная избирательная комиссия"
+   ]
+  },
+  {
+   "id": "bc8d995c",
+   "sk": 6,
+   "art": "84",
+   "artsk": "VI",
+   "q": "Kas skiria valstybinius apdovanojimus?",
+   "qru": "Кто присуждает государственные награды?",
+   "opts": [
+    "Respublikos Prezidentas",
+    "Seimo Pirmininkas",
+    "Vyriausybės atstovas"
+   ],
+   "optsru": [
+    "Президент Республики",
+    "Председатель Сейма",
+    "представитель Правительства"
    ]
   },
   {
@@ -15380,6 +16090,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "05baa0ae",
+   "sk": 6,
+   "art": "86",
+   "artsk": "VI",
+   "q": "Už ką Respublikos Prezidentas gali būti prieš laiką pašalintas iš pareigų?",
+   "qru": "За что Президент Республики может быть досрочно отстранён от должности?",
+   "opts": [
+    "už šiurkštų Konstitucijos pažeidimą ar priesaikos sulaužymą",
+    "už nuolatinius nesutarimus su Vyriausybe ar Seimo Pirmininku",
+    "už mažą žmonių pasitikėjimą visuomenės nuomonės apklausose"
+   ],
+   "optsru": [
+    "за грубое нарушение Конституции или нарушение присяги",
+    "за постоянные разногласия с Правительством или Председателем Сейма",
+    "за низкое доверие людей в опросах общественного мнения"
+   ]
+  },
+  {
    "id": "9507d40f",
    "sk": 6,
    "art": "88",
@@ -15395,6 +16123,24 @@ window.KONST = {
     "Сейм с учётом заключения Конституционного суда",
     "Правительство, получив справку врачей",
     "Верховный суд своим определением"
+   ]
+  },
+  {
+   "id": "1b40c368",
+   "sk": 6,
+   "art": "89",
+   "artsk": "VI",
+   "q": "Kas pavaduoja į užsienį laikinai išvykusį Respublikos Prezidentą?",
+   "qru": "Кто замещает Президента Республики, временно уехавшего за границу?",
+   "opts": [
+    "Seimo Pirmininkas",
+    "Ministras Pirmininkas",
+    "užsienio reikalų ministras"
+   ],
+   "optsru": [
+    "Председатель Сейма",
+    "Премьер-министр",
+    "министр иностранных дел"
    ]
   },
   {
@@ -15467,6 +16213,24 @@ window.KONST = {
     "когда Сейм одобряет его программу",
     "когда министры приносят присягу Президенту Республики",
     "сразу после назначения"
+   ]
+  },
+  {
+   "id": "331ab2d2",
+   "sk": 7,
+   "art": "92",
+   "artsk": "VII",
+   "q": "Kam Vyriausybė grąžina savo įgaliojimus po Seimo rinkimų?",
+   "qru": "Кому Правительство возвращает свои полномочия после выборов в Сейм?",
+   "opts": [
+    "Respublikos Prezidentui",
+    "naujai išrinktam Seimui",
+    "Konstituciniam Teismui"
+   ],
+   "optsru": [
+    "Президенту Республики",
+    "вновь избранному Сейму",
+    "Конституционному суду"
    ]
   },
   {
@@ -15560,6 +16324,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "ac4fe9c5",
+   "sk": 7,
+   "art": "94",
+   "artsk": "VII",
+   "q": "Kas koordinuoja ministerijų veiklą?",
+   "qru": "Кто координирует деятельность министерств?",
+   "opts": [
+    "Vyriausybė",
+    "Seimo komitetai",
+    "Valstybės kontrolė"
+   ],
+   "optsru": [
+    "Правительство",
+    "комитеты Сейма",
+    "Государственный контроль"
+   ]
+  },
+  {
    "id": "56137cd0",
    "sk": 7,
    "art": "95",
@@ -15575,6 +16357,24 @@ window.KONST = {
     "Премьер-министр и министр соответствующей сферы",
     "Президент Республики и Председатель Сейма",
     "все члены Правительства вместе"
+   ]
+  },
+  {
+   "id": "7ca25f0d",
+   "sk": 7,
+   "art": "96",
+   "artsk": "VII",
+   "q": "Kam tiesiogiai pavaldūs ministrai?",
+   "qru": "Кому непосредственно подчинены министры?",
+   "opts": [
+    "Ministrui Pirmininkui",
+    "Seimo Pirmininkui",
+    "Respublikos Prezidentui"
+   ],
+   "optsru": [
+    "Премьер-министру",
+    "Председателю Сейма",
+    "Президенту Республики"
    ]
   },
   {
@@ -15647,6 +16447,24 @@ window.KONST = {
     "нет, нужно предварительное согласие Сейма",
     "да, по решению прокурора",
     "да, если согласен Премьер-министр"
+   ]
+  },
+  {
+   "id": "575b6764",
+   "sk": 7,
+   "art": "101",
+   "artsk": "VII",
+   "q": "Ką turi padaryti Vyriausybė, kai pasikeičia daugiau kaip pusė ministrų?",
+   "qru": "Что должно сделать Правительство, когда сменилось больше половины министров?",
+   "opts": [
+    "iš naujo gauti Seimo įgaliojimus",
+    "paskelbti pirmalaikius Seimo rinkimus",
+    "surengti referendumą dėl savo programos"
+   ],
+   "optsru": [
+    "заново получить полномочия от Сейма",
+    "объявить досрочные выборы в Сейм",
+    "провести референдум о своей программе"
    ]
   },
   {
@@ -15740,6 +16558,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "57178d5d",
+   "sk": 8,
+   "art": "103",
+   "artsk": "VIII",
+   "q": "Koks išsilavinimas būtinas Konstitucinio Teismo teisėjui?",
+   "qru": "Какое образование обязательно для судьи Конституционного суда?",
+   "opts": [
+    "aukštasis teisinis",
+    "aukštasis ekonominis",
+    "aukštasis istorinis"
+   ],
+   "optsru": [
+    "высшее юридическое",
+    "высшее экономическое",
+    "высшее историческое"
+   ]
+  },
+  {
    "id": "a4a24c35",
    "sk": 8,
    "art": "106",
@@ -15830,6 +16666,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "06333086",
+   "sk": 8,
+   "art": "106",
+   "artsk": "VIII",
+   "q": "Kas gali kreiptis į Konstitucinį Teismą dėl įstatymo atitikties Konstitucijai?",
+   "qru": "Кто может обратиться в Конституционный суд по вопросу соответствия закона Конституции?",
+   "opts": [
+    "Vyriausybė, ne mažiau kaip 1/5 visų Seimo narių ir teismai",
+    "savivaldybių merai, prokurorai ir policijos vadovai",
+    "politinės partijos ir profesinės sąjungos"
+   ],
+   "optsru": [
+    "Правительство, не менее 1/5 всех членов Сейма и суды",
+    "мэры самоуправлений, прокуроры и руководители полиции",
+    "политические партии и профсоюзы"
+   ]
+  },
+  {
    "id": "31fd2ab2",
    "sk": 8,
    "art": "108",
@@ -15870,17 +16724,35 @@ window.KONST = {
    "sk": 9,
    "art": "109",
    "artsk": "IX",
-   "q": "Kam klauso teisėjai, nagrinėdami bylas?",
+   "q": "Ko klauso teisėjai, nagrinėdami bylas?",
    "qru": "Кому подчиняются судьи при рассмотрении дел?",
    "opts": [
-    "tik įstatymui",
-    "Vyriausybei",
-    "Seimo Pirmininkui"
+    "tik įstatymo",
+    "Vyriausybės",
+    "Seimo Pirmininko"
    ],
    "optsru": [
     "только закону",
     "Правительству",
     "Председателю Сейма"
+   ]
+  },
+  {
+   "id": "e302956e",
+   "sk": 9,
+   "art": "109",
+   "artsk": "IX",
+   "q": "Kieno vardu teismas priima sprendimus?",
+   "qru": "От чьего имени суд принимает решения?",
+   "opts": [
+    "Lietuvos Respublikos",
+    "Respublikos Prezidento",
+    "Teisingumo ministerijos"
+   ],
+   "optsru": [
+    "Литовской Республики",
+    "Президента Республики",
+    "Министерства юстиции"
    ]
   },
   {
@@ -15989,7 +16861,8 @@ window.KONST = {
     "поддерживает государственное обвинение",
     "объявляет вынесенный судом приговор",
     "защищает обвиняемого в суде"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "e6fcf3c2",
@@ -16061,6 +16934,60 @@ window.KONST = {
     "Сейм",
     "Президент Республики",
     "министр юстиции"
+   ]
+  },
+  {
+   "id": "abb5ba60",
+   "sk": 9,
+   "art": "117",
+   "artsk": "IX",
+   "q": "Kaip visuose teismuose nagrinėjamos bylos?",
+   "qru": "Как во всех судах рассматриваются дела?",
+   "opts": [
+    "viešai",
+    "slaptai",
+    "raštu"
+   ],
+   "optsru": [
+    "публично",
+    "тайно",
+    "письменно"
+   ]
+  },
+  {
+   "id": "b898ee9f",
+   "sk": 9,
+   "art": "117",
+   "artsk": "IX",
+   "q": "Kas teisme garantuojama asmeniui, nemokančiam lietuvių kalbos?",
+   "qru": "Что в суде гарантируется человеку, не владеющему литовским языком?",
+   "opts": [
+    "teisė dalyvauti per vertėją",
+    "teisė į procesą gimtąja kalba",
+    "teisė į nemokamus kalbos kursus"
+   ],
+   "optsru": [
+    "право участвовать через переводчика",
+    "право на процесс на родном языке",
+    "право на бесплатные курсы языка"
+   ]
+  },
+  {
+   "id": "0748f1d6",
+   "sk": 9,
+   "art": "118",
+   "artsk": "IX",
+   "q": "Kas skiria ir atleidžia generalinį prokurorą?",
+   "qru": "Кто назначает и освобождает генерального прокурора?",
+   "opts": [
+    "Respublikos Prezidentas Seimo pritarimu",
+    "Vyriausybė teisingumo ministro teikimu",
+    "Aukščiausiojo Teismo teisėjai balsavimu"
+   ],
+   "optsru": [
+    "Президент Республики с одобрения Сейма",
+    "Правительство по представлению министра юстиции",
+    "судьи Верховного суда голосованием"
    ]
   },
   {
@@ -16190,6 +17117,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "eefd918c",
+   "sk": 10,
+   "art": "121",
+   "artsk": "X",
+   "q": "Ką turi teisę nustatyti savivaldybių tarybos?",
+   "qru": "Что имеют право устанавливать советы самоуправлений?",
+   "opts": [
+    "vietines rinkliavas",
+    "muitus prekėms iš užsienio",
+    "baudžiamuosius įstatymus"
+   ],
+   "optsru": [
+    "местные сборы",
+    "таможенные пошлины на товары из-за границы",
+    "уголовные законы"
+   ]
+  },
+  {
    "id": "33f73340",
    "sk": 10,
    "art": "122",
@@ -16205,6 +17150,24 @@ window.KONST = {
     "в суд",
     "только к Председателю Сейма",
     "только к представителю Правительства"
+   ]
+  },
+  {
+   "id": "8b26add1",
+   "sk": 10,
+   "art": "123",
+   "artsk": "X",
+   "q": "Kas gali laikinai įvesti tiesioginį valdymą savivaldybės teritorijoje?",
+   "qru": "Кто может временно ввести прямое правление на территории самоуправления?",
+   "opts": [
+    "Seimas",
+    "Vyriausybė",
+    "Vyriausybės atstovas"
+   ],
+   "optsru": [
+    "Сейм",
+    "Правительство",
+    "представитель Правительства"
    ]
   },
   {
@@ -16262,6 +17225,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "abf42c5b",
+   "sk": 11,
+   "art": "126",
+   "artsk": "XI",
+   "q": "Kas vadovauja Lietuvos bankui?",
+   "qru": "Кто руководит Банком Литвы?",
+   "opts": [
+    "banko valdyba",
+    "finansų ministras",
+    "Seimo komitetas"
+   ],
+   "optsru": [
+    "правление банка",
+    "министр финансов",
+    "комитет Сейма"
+   ]
+  },
+  {
    "id": "0049f0cc",
    "sk": 11,
    "art": "127",
@@ -16277,6 +17258,24 @@ window.KONST = {
     "законы Литовской Республики",
     "постановления Правительства",
     "Банк Литвы"
+   ]
+  },
+  {
+   "id": "5a66a821",
+   "sk": 11,
+   "art": "127",
+   "artsk": "XI",
+   "q": "Kas sudaro Lietuvos biudžetinę sistemą?",
+   "qru": "Из чего состоит бюджетная система Литвы?",
+   "opts": [
+    "valstybės biudžetas ir savivaldybių biudžetai",
+    "valstybės biudžetas ir Lietuvos banko atsargos",
+    "ministerijų biudžetai ir valstybės skolos"
+   ],
+   "optsru": [
+    "государственный бюджет и бюджеты самоуправлений",
+    "государственный бюджет и резервы Банка Литвы",
+    "бюджеты министерств и государственные долги"
    ]
   },
   {
@@ -16637,7 +17636,8 @@ window.KONST = {
     "при угрозе конституционному строю или общественному спокойствию",
     "когда Правительство ушло в отставку, а новое ещё не сформировано",
     "когда Сейм до начала года не утвердил новый государственный бюджет"
-   ]
+   ],
+   "real": 1
   },
   {
    "id": "264daf52",
@@ -16655,6 +17655,42 @@ window.KONST = {
     "если это не противоречит интересам государства и его независимости",
     "только если этого требуют соседние государства",
     "всегда, без всяких условий"
+   ]
+  },
+  {
+   "id": "5788c277",
+   "sk": 13,
+   "art": "138",
+   "artsk": "XIII",
+   "q": "Kuo tampa Seimo ratifikuotos tarptautinės sutartys?",
+   "qru": "Чем становятся ратифицированные Сеймом международные договоры?",
+   "opts": [
+    "Lietuvos teisinės sistemos dalimi",
+    "Konstitucijos pataisomis ir priedais",
+    "patarimais Seimui ir Vyriausybei"
+   ],
+   "optsru": [
+    "частью правовой системы Литвы",
+    "поправками и приложениями к Конституции",
+    "советами Сейму и Правительству"
+   ]
+  },
+  {
+   "id": "ed4934c3",
+   "sk": 13,
+   "art": "139",
+   "artsk": "XIII",
+   "q": "Kokią tarnybą įstatymo nustatyta tvarka privalo atlikti Lietuvos piliečiai?",
+   "qru": "Какую службу в установленном законом порядке обязаны проходить граждане Литвы?",
+   "opts": [
+    "karo ar alternatyviąją krašto apsaugos",
+    "policijos ar valstybės sienos apsaugos",
+    "gaisrinę ar medicinos pagalbos"
+   ],
+   "optsru": [
+    "военную или альтернативную по охране края",
+    "полицейскую или пограничную",
+    "пожарную или медицинской помощи"
    ]
   },
   {
@@ -16676,6 +17712,24 @@ window.KONST = {
    ]
   },
   {
+   "id": "b05019c9",
+   "sk": 13,
+   "art": "142",
+   "artsk": "XIII",
+   "q": "Kas ginkluoto užpuolimo atveju nedelsdamas priima sprendimą dėl gynybos?",
+   "qru": "Кто в случае вооружённого нападения незамедлительно принимает решение об обороне?",
+   "opts": [
+    "Respublikos Prezidentas",
+    "krašto apsaugos ministras",
+    "kariuomenės vadas"
+   ],
+   "optsru": [
+    "Президент Республики",
+    "министр охраны края",
+    "командующий армией"
+   ]
+  },
+  {
    "id": "c1de8b81",
    "sk": 13,
    "art": "143",
@@ -16691,6 +17745,24 @@ window.KONST = {
     "не позднее чем через три месяца после окончания войны",
     "не позднее чем через год после окончания войны",
     "только после принятия новой Конституции"
+   ]
+  },
+  {
+   "id": "526bab70",
+   "sk": 13,
+   "art": "144",
+   "artsk": "XIII",
+   "q": "Kas neatidėliotinais atvejais įveda nepaprastąją padėtį tarp Seimo sesijų?",
+   "qru": "Кто в неотложных случаях вводит чрезвычайное положение между сессиями Сейма?",
+   "opts": [
+    "Respublikos Prezidentas",
+    "Ministras Pirmininkas",
+    "Seimo Pirmininkas"
+   ],
+   "optsru": [
+    "Президент Республики",
+    "Премьер-министр",
+    "Председатель Сейма"
    ]
   },
   {
@@ -16838,6 +17910,42 @@ window.KONST = {
    ]
   },
   {
+   "id": "55f9326c",
+   "sk": 14,
+   "art": "148",
+   "artsk": "XIV",
+   "q": "Kurių Konstitucijos skirsnių nuostatos gali būti keičiamos tik referendumu?",
+   "qru": "Положения каких глав Конституции можно изменить только референдумом?",
+   "opts": [
+    "„Lietuvos valstybė“ ir „Konstitucijos keitimas“",
+    "„Seimas“ ir „Respublikos Prezidentas“",
+    "„Teismas“ ir „Konstitucinis Teismas“"
+   ],
+   "optsru": [
+    "«Литовское государство» и «Изменение Конституции»",
+    "«Сейм» и «Президент Республики»",
+    "«Суд» и «Конституционный суд»"
+   ]
+  },
+  {
+   "id": "8dd99474",
+   "sk": 14,
+   "art": "148",
+   "artsk": "XIV",
+   "q": "Kada Seimui galima iš naujo teikti nepriimtą Konstitucijos pataisą?",
+   "qru": "Когда можно вновь внести в Сейм непринятую поправку к Конституции?",
+   "opts": [
+    "ne anksčiau kaip po metų",
+    "ne anksčiau kaip po mėnesio",
+    "ne anksčiau kaip po ketverių metų"
+   ],
+   "optsru": [
+    "не ранее чем через год",
+    "не ранее чем через месяц",
+    "не ранее чем через четыре года"
+   ]
+  },
+  {
    "id": "c11f7f54",
    "sk": 14,
    "art": "150",
@@ -16910,6 +18018,9 @@ window.KONST = {
    ]
   }
  ],
+ "examAlias": {
+  "0f6c5a96": "883a46b9"
+ },
  "stories": {
   "1": [
    "s1",

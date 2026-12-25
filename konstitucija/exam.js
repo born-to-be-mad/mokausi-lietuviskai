@@ -43,12 +43,19 @@
   const plural = (n, one, few, many) => { const a = n % 10, b = n % 100;
     return `${n} ${a === 1 && b !== 11 ? one : a >= 2 && a <= 4 && (b < 12 || b > 14) ? few : many}`; };
 
-  // журнал по вопросам (id — из текста вопроса): right / wrong — сколько раз, s — верно подряд без подсказки перевода,
+  // журнал по вопросам (id — постоянный, колонка id в egzaminas.tsv; заменённые id — D.examAlias): right / wrong — сколько раз, s — верно подряд без подсказки перевода,
   // w — был неверный ответ и после него ещё нет KNOWN верных подряд (одно угадывание — 1 из 3 — слабость не снимает),
   // t — когда последний ответ (и для синхронизации, sync.js), wt — когда последняя ошибка («Paskutinės klaidos»).
   // Вопрос новый, слабый (w), выучен (s ≥ KNOWN) или изучается; выученный, но не встречавшийся REVIEW_DAYS дней, — пора
   // повторить (в «Kartoti»; готовность это не снижает)
-  const journal = () => read(JOURNAL, {});
+  const journal = () => {
+    const j = read(JOURNAL, {});
+    for (const [old, id] of Object.entries(D.examAlias || {})) if (j[old]) {   // прогресс под старым id — к новому, свежее важнее
+      if (!j[id] || (j[old].t || 0) > (j[id].t || 0)) j[id] = j[old];
+      delete j[old];
+    }
+    return j;
+  };
   const state = r => !r ? 'new' : r.w ? 'weak' : (r.s || 0) >= KNOWN ? 'known' : 'learn';
   const due = r => state(r) === 'known' && Date.now() - (r.t || 0) > REVIEW_DAYS * DAY;
   const RANK = { new: 0, weak: 1, learn: 2, known: 3 };
@@ -94,6 +101,10 @@
     for (const q of bank) { if (chosen.length >= n) break; if (!used.has(q.id)) take(q); }
     return prep(chosen);
   }
+
+  // «Iš tikro egzamino»: вопросы, которые вспомнили сдавшие (колонка tikras в egzaminas.tsv) — тренировкой, все сразу
+  const REAL = D.exam.filter(q => q.real);
+  const startReal = () => start('practice', REAL.map(q => Object.assign({}, q)), 'Iš tikro egzamino');
 
   let ex = null, timer = null, keyHandler = null;
   const spent = () => Math.round((Date.now() - ex.t0) / 1000);
@@ -595,6 +606,8 @@
         [[N, `${N} klausimų`, ''], [QUICK, `${QUICK} klausimai`, ' (~3 min)']].map(([k, lt, ru]) =>
           el('button', { type: 'button', 'aria-pressed': String(n === k), on: { click: () => { write(LEN, k); home(); } } },
             lt, ru ? el('span', { class: 'ru' }, ru) : null))),
+      REAL.length ? el('p', { class: 'realset' }, el('button', { class: 'linkish', type: 'button', on: { click: startReal } },
+        `Iš tikro egzamino · ${REAL.length} `, el('span', { class: 'ru' }, '(их вспомнили сдавшие)'))) : null,
       planCard(r),
       readyCard(r),
       chaptersCard(r),
@@ -628,9 +641,10 @@
     if (keyHandler && !e.ctrlKey && !e.metaKey && !e.altKey && !/^(SELECT|INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) keyHandler(e);
   });
   if (S) S.onReady(ok => { if (ok && ex && !ex.done) show(); });
-  const qsk = +new URLSearchParams(location.search).get('sk'), qc = chapter(qsk);   // ?sk=N — вопросы одной главы (из плана, с витрины)
+  const url = new URLSearchParams(location.search), qsk = +url.get('sk'), qc = chapter(qsk);   // ?sk=N — вопросы одной главы (из плана, с витрины)
   if (location.hash === '#planas') setOpen('planas', true);
   home();
   if (qc) { history.replaceState(null, '', location.pathname); start('practice', chapterQs(qsk), `${qc.roman} skyrius`); }
+  else if (url.get('set') === 'tikras' && REAL.length) { history.replaceState(null, '', location.pathname); startReal(); }   // с «Apie egzaminą»
   else if (location.hash === '#planas') document.getElementById('planas')?.scrollIntoView({ block: 'start' });
 })();

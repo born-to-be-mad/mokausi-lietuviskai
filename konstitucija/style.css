@@ -208,6 +208,7 @@ details.card.fold[open] > summary { margin-bottom: 12px; }
 /* длина тренировки: 20 или 5 */
 .lenpick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: -4px 0 14px; font-size: .9rem; }
 .lenpick .lenlab { color: var(--muted); }
+.realset { margin: -8px 0 12px; }
 @media (max-width: 600px) { .lenpick .lenlab { display: none; } }   /* телефон: две кнопки в строку */
 .lenpick button { min-height: 40px; padding: 6px 12px; border: 1px solid var(--control); border-radius: 999px; background: var(--card);
   font-weight: 600; cursor: pointer; }
