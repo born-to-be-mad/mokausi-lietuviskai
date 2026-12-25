@@ -70,7 +70,7 @@ body { display: flex; flex-direction: column; height: 100vh; height: 100dvh; ove
   /* экранная клавиатура открыта (поле ввода в фокусе) — панель не нужна */
   body:has(:is(input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="file"]), textarea):focus) .tabbar { display: none; }
 }
-@media screen and (max-width: 1000px) { .shell-foot .url { display: none; } }   /* адрес сайта — только на печати и широком экране */
+@media screen { .shell-foot .url { display: none; } }   /* адрес сайта — только на печати: на экране он и так в адресной строке */
 @media screen and (max-width: 600px) { .shell-foot .long { display: none; } }
 
 /* экзамен на время: ничего лишнего — без разделов и нижней панели (exam.js ставит body.focus-mode) */
