@@ -10829,6 +10829,26 @@ window.KONST = {
    "forms": "",
    "items": [
     {
+     "key": "f:120",
+     "lemma": "Lietuvos valstybės teisiniai pamatai – Lietuvos Statutai ir Lietuvos Respublikos Konstitucijos.",
+     "lt": "Lietuvos valstybės teisiniai pamatai – Lietuvos Statutai ir Lietuvos Respublikos Konstitucijos.",
+     "ru": "Правовые устои Литовского государства – Литовские Статуты и Конституции Литовской Республики.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "0",
+     "artsk": "",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Lietuvos valstybės teisiniai pamatai – Lietuvos Statutai ir Lietuvos Respublikos ___.",
+      "answer": "Konstitucijos",
+      "lemma": "Konstitucija",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:1",
      "lemma": "Lietuvos valstybė yra nepriklausoma demokratinė respublika.",
      "lt": "Lietuvos valstybė yra nepriklausoma demokratinė respublika.",
@@ -10865,6 +10885,26 @@ window.KONST = {
       "text": "___ priklauso Tautai.",
       "answer": "Suverenitetas",
       "lemma": "suverenitetas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:121",
+     "lemma": "Tauta ir kiekvienas pilietis turi teisę priešintis bet kam, kas prievarta kėsinasi į Lietuvos nepriklausomybę.",
+     "lt": "Tauta ir kiekvienas pilietis turi teisę priešintis bet kam, kas prievarta kėsinasi į Lietuvos nepriklausomybę.",
+     "ru": "Народ и каждый гражданин имеют право противостоять любому, кто насильственно посягает на независимость Литвы.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "3",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Tauta ir kiekvienas pilietis turi teisę priešintis bet kam, kas prievarta kėsinasi į Lietuvos ___.",
+      "answer": "nepriklausomybę",
+      "lemma": "nepriklausomybė",
       "cat": "term"
      }
     },
@@ -10909,6 +10949,106 @@ window.KONST = {
      }
     },
     {
+     "key": "f:122",
+     "lemma": "Kiekvienas savo teises gali ginti remdamasis Konstitucija.",
+     "lt": "Kiekvienas savo teises gali ginti remdamasis Konstitucija.",
+     "ru": "Каждый может защищать свои права, опираясь на Конституцию.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "6",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Kiekvienas savo teises gali ginti remdamasis ___.",
+      "answer": "Konstitucija",
+      "lemma": "Konstitucija",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:123",
+     "lemma": "Negalioja joks įstatymas, priešingas Konstitucijai.",
+     "lt": "Negalioja joks įstatymas, priešingas Konstitucijai.",
+     "ru": "Не действует никакой закон, противоречащий Конституции.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "7",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Negalioja joks įstatymas, priešingas ___.",
+      "answer": "Konstitucijai",
+      "lemma": "Konstitucija",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:124",
+     "lemma": "Galioja tik paskelbti įstatymai.",
+     "lt": "Galioja tik paskelbti įstatymai.",
+     "ru": "Действуют только обнародованные законы.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "7",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Galioja tik ___ įstatymai.",
+      "answer": "paskelbti",
+      "lemma": "paskelbti",
+      "cat": "verb"
+     }
+    },
+    {
+     "key": "f:125",
+     "lemma": "Įstatymo nežinojimas neatleidžia nuo atsakomybės.",
+     "lt": "Įstatymo nežinojimas neatleidžia nuo atsakomybės.",
+     "ru": "Незнание закона не освобождает от ответственности.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "7",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Įstatymo nežinojimas neatleidžia nuo ___.",
+      "answer": "atsakomybės",
+      "lemma": "atsakomybė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:126",
+     "lemma": "Valstybinės valdžios užgrobimas smurtu yra antikonstitucinis ir neteisėtas.",
+     "lt": "Valstybinės valdžios užgrobimas smurtu yra antikonstitucinis ir neteisėtas.",
+     "ru": "Захват государственной власти путём насилия антиконституционен и незаконен.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "8",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Valstybinės valdžios užgrobimas smurtu yra antikonstitucinis ir ___.",
+      "answer": "neteisėtas",
+      "lemma": "neteisėtas",
+      "cat": "adj"
+     }
+    },
+    {
      "key": "f:5",
      "lemma": "Svarbiausi Valstybės bei Tautos klausimai sprendžiami referendumu.",
      "lt": "Svarbiausi Valstybės bei Tautos klausimai sprendžiami referendumu.",
@@ -10929,6 +11069,55 @@ window.KONST = {
      }
     },
     {
+     "key": "f:127",
+     "lemma": "Valstybės sienos gali būti keičiamos tik tarptautine sutartimi, kai ją ratifikuoja 4/5 visų Seimo narių.",
+     "lt": "Valstybės sienos gali būti keičiamos tik tarptautine sutartimi, kai ją ratifikuoja 4/5 visų Seimo narių.",
+     "ru": "Государственные границы могут быть изменены только международным договором, когда его ратифицируют 4/5 всех членов Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "10",
+     "artsk": "I",
+     "sk": 1,
+     "num": {
+      "text": "Valstybės sienos gali būti keičiamos tik tarptautine sutartimi, kai ją ratifikuoja ___ visų Seimo narių.",
+      "answer": "4/5",
+      "options": [
+       "3/5",
+       "2/3",
+       "3/4",
+       "4/5"
+      ]
+     },
+     "cloze": {
+      "text": "___ sienos gali būti keičiamos tik tarptautine sutartimi, kai ją ratifikuoja 4/5 visų Seimo narių.",
+      "answer": "Valstybės",
+      "lemma": "valstybė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:128",
+     "lemma": "Administracinius vienetus ir jų ribas nustato įstatymas.",
+     "lt": "Administracinius vienetus ir jų ribas nustato įstatymas.",
+     "ru": "Административные единицы и их границы устанавливает закон.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "11",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "___ vienetus ir jų ribas nustato įstatymas.",
+      "answer": "Administracinius",
+      "lemma": "administracinis",
+      "cat": "adj"
+     }
+    },
+    {
      "key": "f:6",
      "lemma": "Lietuvos Respublikos pilietybė įgyjama gimstant.",
      "lt": "Lietuvos Respublikos pilietybė įgyjama gimstant.",
@@ -10945,6 +11134,46 @@ window.KONST = {
       "text": "Lietuvos Respublikos ___ įgyjama gimstant.",
       "answer": "pilietybė",
       "lemma": "pilietybė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:129",
+     "lemma": "Lietuvos valstybė globoja savo piliečius užsienyje.",
+     "lt": "Lietuvos valstybė globoja savo piliečius užsienyje.",
+     "ru": "Литовское государство опекает своих граждан за рубежом.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "13",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Lietuvos ___ globoja savo piliečius užsienyje.",
+      "answer": "valstybė",
+      "lemma": "valstybė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:130",
+     "lemma": "Draudžiama išduoti Lietuvos pilietį kitai valstybei, jeigu tarptautinė sutartis nenustato kitaip.",
+     "lt": "Draudžiama išduoti Lietuvos pilietį kitai valstybei, jeigu tarptautinė sutartis nenustato kitaip.",
+     "ru": "Запрещается выдавать гражданина Литвы другому государству, если международный договор не устанавливает иное.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "13",
+     "artsk": "I",
+     "sk": 1,
+     "num": null,
+     "cloze": {
+      "text": "Draudžiama išduoti Lietuvos pilietį kitai ___, jeigu tarptautinė sutartis nenustato kitaip.",
+      "answer": "valstybei",
+      "lemma": "valstybė",
       "cat": "term"
      }
     },
@@ -11184,6 +11413,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:131",
+     "lemma": "Laisvė reikšti įsitikinimus nesuderinama su neapykantos kurstymu, šmeižtu ir dezinformacija.",
+     "lt": "Laisvė reikšti įsitikinimus nesuderinama su neapykantos kurstymu, šmeižtu ir dezinformacija.",
+     "ru": "Свобода выражать убеждения несовместима с разжиганием ненависти, клеветой и дезинформацией.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "25",
+     "artsk": "II",
+     "sk": 2,
+     "num": null,
+     "cloze": {
+      "text": "Laisvė ___ įsitikinimus nesuderinama su neapykantos kurstymu, šmeižtu ir dezinformacija.",
+      "answer": "reikšti",
+      "lemma": "reikšti",
+      "cat": "verb"
+     }
+    },
+    {
      "key": "f:19",
      "lemma": "Minties, tikėjimo ir sąžinės laisvė yra nevaržoma.",
      "lt": "Minties, tikėjimo ir sąžinės laisvė yra nevaržoma.",
@@ -11200,6 +11449,46 @@ window.KONST = {
       "text": "Minties, tikėjimo ir sąžinės ___ yra nevaržoma.",
       "answer": "laisvė",
       "lemma": "laisvė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:132",
+     "lemma": "Religija ar tikėjimu negali būti pateisinamas nusikaltimas.",
+     "lt": "Religija ar tikėjimu negali būti pateisinamas nusikaltimas.",
+     "ru": "Религией или верой не может оправдываться преступление.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "27",
+     "artsk": "II",
+     "sk": 2,
+     "num": null,
+     "cloze": {
+      "text": "Religija ar tikėjimu negali būti pateisinamas ___.",
+      "answer": "nusikaltimas",
+      "lemma": "nusikaltimas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:133",
+     "lemma": "Žmogus privalo laikytis Konstitucijos ir įstatymų, nevaržyti kitų žmonių teisių ir laisvių.",
+     "lt": "Žmogus privalo laikytis Konstitucijos ir įstatymų, nevaržyti kitų žmonių teisių ir laisvių.",
+     "ru": "Человек обязан соблюдать Конституцию и законы, не стеснять права и свободы других людей.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "28",
+     "artsk": "II",
+     "sk": 2,
+     "num": null,
+     "cloze": {
+      "text": "Žmogus privalo laikytis ___ ir įstatymų, nevaržyti kitų žmonių teisių ir laisvių.",
+      "answer": "Konstitucijos",
+      "lemma": "Konstitucija",
       "cat": "term"
      }
     },
@@ -11224,6 +11513,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:134",
+     "lemma": "Asmuo, kurio konstitucinės teisės pažeidžiamos, turi teisę kreiptis į teismą.",
+     "lt": "Asmuo, kurio konstitucinės teisės pažeidžiamos, turi teisę kreiptis į teismą.",
+     "ru": "Лицо, чьи конституционные права нарушаются, имеет право обратиться в суд.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "30",
+     "artsk": "II",
+     "sk": 2,
+     "num": null,
+     "cloze": {
+      "text": "Asmuo, kurio konstitucinės teisės pažeidžiamos, turi teisę ___ į teismą.",
+      "answer": "kreiptis",
+      "lemma": "kreiptis",
+      "cat": "verb"
+     }
+    },
+    {
      "key": "f:21",
      "lemma": "Asmuo laikomas nekaltu, kol jo kaltumas neįrodytas.",
      "lt": "Asmuo laikomas nekaltu, kol jo kaltumas neįrodytas.",
@@ -11241,6 +11550,26 @@ window.KONST = {
       "answer": "Asmuo",
       "lemma": "asmuo",
       "cat": "term"
+     }
+    },
+    {
+     "key": "f:135",
+     "lemma": "Negalima drausti piliečiui grįžti į Lietuvą.",
+     "lt": "Negalima drausti piliečiui grįžti į Lietuvą.",
+     "ru": "Нельзя запретить гражданину вернуться в Литву.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "32",
+     "artsk": "II",
+     "sk": 2,
+     "num": null,
+     "cloze": {
+      "text": "Negalima ___ piliečiui grįžti į Lietuvą.",
+      "answer": "drausti",
+      "lemma": "drausti",
+      "cat": "verb"
      }
     },
     {
@@ -11293,6 +11622,46 @@ window.KONST = {
      }
     },
     {
+     "key": "f:136",
+     "lemma": "Piliečiai gali laisvai vienytis į bendrijas, politines partijas ar asociacijas.",
+     "lt": "Piliečiai gali laisvai vienytis į bendrijas, politines partijas ar asociacijas.",
+     "ru": "Граждане могут свободно объединяться в общества, политические партии или ассоциации.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "35",
+     "artsk": "II",
+     "sk": 2,
+     "num": null,
+     "cloze": {
+      "text": "Piliečiai gali laisvai ___ į bendrijas, politines partijas ar asociacijas.",
+      "answer": "vienytis",
+      "lemma": "vienytis",
+      "cat": "verb"
+     }
+    },
+    {
+     "key": "f:137",
+     "lemma": "Niekas negali būti verčiamas priklausyti politinei partijai.",
+     "lt": "Niekas negali būti verčiamas priklausyti politinei partijai.",
+     "ru": "Никто не может быть принуждён состоять в политической партии.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "35",
+     "artsk": "II",
+     "sk": 2,
+     "num": null,
+     "cloze": {
+      "text": "Niekas negali būti verčiamas ___ politinei partijai.",
+      "answer": "priklausyti",
+      "lemma": "priklausyti",
+      "cat": "verb"
+     }
+    },
+    {
      "key": "f:24",
      "lemma": "Piliečiai gali rinktis be ginklo į taikius susirinkimus.",
      "lt": "Piliečiai gali rinktis be ginklo į taikius susirinkimus.",
@@ -11309,6 +11678,26 @@ window.KONST = {
       "text": "Piliečiai gali ___ be ginklo į taikius susirinkimus.",
       "answer": "rinktis",
       "lemma": "rinktis",
+      "cat": "verb"
+     }
+    },
+    {
+     "key": "f:138",
+     "lemma": "Piliečiai, priklausantys tautinėms bendrijoms, turi teisę puoselėti savo kalbą, kultūrą ir papročius.",
+     "lt": "Piliečiai, priklausantys tautinėms bendrijoms, turi teisę puoselėti savo kalbą, kultūrą ir papročius.",
+     "ru": "Граждане, принадлежащие к национальным общинам, имеют право развивать свой язык, культуру и обычаи.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "37",
+     "artsk": "II",
+     "sk": 2,
+     "num": null,
+     "cloze": {
+      "text": "Piliečiai, priklausantys tautinėms bendrijoms, turi teisę ___ savo kalbą, kultūrą ir papročius.",
+      "answer": "puoselėti",
+      "lemma": "puoselėti",
       "cat": "verb"
      }
     },
@@ -11522,6 +11911,46 @@ window.KONST = {
      }
     },
     {
+     "key": "f:139",
+     "lemma": "Tautinės bendrijos savo kultūros reikalus ir švietimą tvarko savarankiškai.",
+     "lt": "Tautinės bendrijos savo kultūros reikalus ir švietimą tvarko savarankiškai.",
+     "ru": "Национальные общины самостоятельно ведают делами своей культуры и просвещением.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "45",
+     "artsk": "III",
+     "sk": 3,
+     "num": null,
+     "cloze": {
+      "text": "Tautinės bendrijos savo kultūros reikalus ir švietimą tvarko ___.",
+      "answer": "savarankiškai",
+      "lemma": "savarankiškai",
+      "cat": "other"
+     }
+    },
+    {
+     "key": "f:140",
+     "lemma": "Tautinėms bendrijoms valstybė teikia paramą.",
+     "lt": "Tautinėms bendrijoms valstybė teikia paramą.",
+     "ru": "Национальным общинам государство оказывает поддержку.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "45",
+     "artsk": "III",
+     "sk": 3,
+     "num": null,
+     "cloze": {
+      "text": "Tautinėms bendrijoms ___ teikia paramą.",
+      "answer": "valstybė",
+      "lemma": "valstybė",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:35",
      "lemma": "Lietuvos ūkis grindžiamas privačios nuosavybės teise.",
      "lt": "Lietuvos ūkis grindžiamas privačios nuosavybės teise.",
@@ -11578,6 +12007,26 @@ window.KONST = {
       "text": "___ gina vartotojo interesus.",
       "answer": "Valstybė",
       "lemma": "valstybė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:141",
+     "lemma": "Žemės gelmės išimtine nuosavybės teise priklauso Lietuvos Respublikai.",
+     "lt": "Žemės gelmės išimtine nuosavybės teise priklauso Lietuvos Respublikai.",
+     "ru": "Недра на праве исключительной собственности принадлежат Литовской Республике.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "47",
+     "artsk": "IV",
+     "sk": 4,
+     "num": null,
+     "cloze": {
+      "text": "Žemės gelmės išimtine ___ teise priklauso Lietuvos Respublikai.",
+      "answer": "nuosavybės",
+      "lemma": "nuosavybė",
       "cat": "term"
      }
     },
@@ -11722,6 +12171,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:142",
+     "lemma": "Įstatymas draudžia niokoti žemę, teršti vandenis ir orą.",
+     "lt": "Įstatymas draudžia niokoti žemę, teršti vandenis ir orą.",
+     "ru": "Закон запрещает опустошать землю, загрязнять воды и воздух.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "54",
+     "artsk": "IV",
+     "sk": 4,
+     "num": null,
+     "cloze": {
+      "text": "___ draudžia niokoti žemę, teršti vandenis ir orą.",
+      "answer": "Įstatymas",
+      "lemma": "įstatymas",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:45",
      "lemma": "Seimą sudaro 141 Seimo narys.",
      "lt": "Seimą sudaro 141 Seimo narys.",
@@ -11795,6 +12264,84 @@ window.KONST = {
      }
     },
     {
+     "key": "f:143",
+     "lemma": "Eiliniai Seimo rinkimai rengiami spalio mėnesio antrą sekmadienį.",
+     "lt": "Eiliniai Seimo rinkimai rengiami spalio mėnesio antrą sekmadienį.",
+     "ru": "Очередные выборы в Сейм проводятся во второе воскресенье октября.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "57",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "Eiliniai Seimo ___ rengiami spalio mėnesio antrą sekmadienį.",
+      "answer": "rinkimai",
+      "lemma": "rinkimai",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:144",
+     "lemma": "Seimas gali paskelbti pirmalaikius rinkimus ne mažesne kaip 3/5 visų Seimo narių balsų dauguma.",
+     "lt": "Seimas gali paskelbti pirmalaikius rinkimus ne mažesne kaip 3/5 visų Seimo narių balsų dauguma.",
+     "ru": "Сейм может объявить досрочные выборы большинством не менее 3/5 голосов всех членов Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "58",
+     "artsk": "V",
+     "sk": 5,
+     "num": {
+      "text": "Seimas gali paskelbti pirmalaikius rinkimus ne mažesne kaip ___ visų Seimo narių balsų dauguma.",
+      "answer": "3/5",
+      "options": [
+       "1/2",
+       "3/5",
+       "2/3",
+       "3/4"
+      ]
+     },
+     "cloze": {
+      "text": "Seimas gali paskelbti ___ rinkimus ne mažesne kaip 3/5 visų Seimo narių balsų dauguma.",
+      "answer": "pirmalaikius",
+      "lemma": "pirmalaikis",
+      "cat": "adj"
+     }
+    },
+    {
+     "key": "f:145",
+     "lemma": "Pirmalaikiai Seimo rinkimai turi būti surengti ne vėliau kaip per 3 mėnesius nuo sprendimo.",
+     "lt": "Pirmalaikiai Seimo rinkimai turi būti surengti ne vėliau kaip per 3 mėnesius nuo sprendimo.",
+     "ru": "Досрочные выборы в Сейм должны быть проведены не позднее чем через 3 месяца после решения.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "58",
+     "artsk": "V",
+     "sk": 5,
+     "num": {
+      "text": "Pirmalaikiai Seimo rinkimai turi būti surengti ne vėliau kaip per ___ mėnesius nuo sprendimo.",
+      "answer": "3",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "cloze": {
+      "text": "___ Seimo rinkimai turi būti surengti ne vėliau kaip per 3 mėnesius nuo sprendimo.",
+      "answer": "Pirmalaikiai",
+      "lemma": "pirmalaikis",
+      "cat": "adj"
+     }
+    },
+    {
      "key": "f:48",
      "lemma": "Seimo narys prisiekia būti ištikimas Lietuvos Respublikai.",
      "lt": "Seimo narys prisiekia būti ištikimas Lietuvos Respublikai.",
@@ -11811,6 +12358,75 @@ window.KONST = {
       "text": "Seimo ___ prisiekia būti ištikimas Lietuvos Respublikai.",
       "answer": "narys",
       "lemma": "narys",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:146",
+     "lemma": "Seimo narys gali būti skiriamas tik Ministru Pirmininku ar ministru.",
+     "lt": "Seimo narys gali būti skiriamas tik Ministru Pirmininku ar ministru.",
+     "ru": "Член Сейма может быть назначен только Премьер-министром или министром.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "60",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "Seimo ___ gali būti skiriamas tik Ministru Pirmininku ar ministru.",
+      "answer": "narys",
+      "lemma": "narys",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:147",
+     "lemma": "Seimo nario darbas atlyginamas iš valstybės biudžeto.",
+     "lt": "Seimo nario darbas atlyginamas iš valstybės biudžeto.",
+     "ru": "Работа члена Сейма оплачивается из государственного бюджета.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "60",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "Seimo nario darbas atlyginamas iš ___ biudžeto.",
+      "answer": "valstybės",
+      "lemma": "valstybė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:148",
+     "lemma": "Interpeliaciją ministrui gali pateikti ne mažesnė kaip 1/5 Seimo narių grupė.",
+     "lt": "Interpeliaciją ministrui gali pateikti ne mažesnė kaip 1/5 Seimo narių grupė.",
+     "ru": "Интерпелляцию министру может внести группа не менее 1/5 членов Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "61",
+     "artsk": "V",
+     "sk": 5,
+     "num": {
+      "text": "Interpeliaciją ministrui gali pateikti ne mažesnė kaip ___ Seimo narių grupė.",
+      "answer": "1/5",
+      "options": [
+       "1/5",
+       "1/4",
+       "1/3",
+       "1/2"
+      ]
+     },
+     "cloze": {
+      "text": "Interpeliaciją ministrui gali pateikti ne mažesnė kaip 1/5 Seimo narių ___.",
+      "answer": "grupė",
+      "lemma": "grupė",
       "cat": "term"
      }
     },
@@ -11835,6 +12451,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:149",
+     "lemma": "Seimo nario įgaliojimai nutrūksta, kai jis netenka Lietuvos Respublikos pilietybės.",
+     "lt": "Seimo nario įgaliojimai nutrūksta, kai jis netenka Lietuvos Respublikos pilietybės.",
+     "ru": "Полномочия члена Сейма прекращаются, когда он утрачивает гражданство Литовской Республики.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "63",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "Seimo nario ___ nutrūksta, kai jis netenka Lietuvos Respublikos pilietybės.",
+      "answer": "įgaliojimai",
+      "lemma": "įgaliojimai",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:50",
      "lemma": "Seimas kasmet renkasi į dvi sesijas – pavasario ir rudens.",
      "lt": "Seimas kasmet renkasi į dvi sesijas – pavasario ir rudens.",
@@ -11852,6 +12488,75 @@ window.KONST = {
       "answer": "Seimas",
       "lemma": "Seimas",
       "cat": "term"
+     }
+    },
+    {
+     "key": "f:150",
+     "lemma": "Pirmasis naujo Seimo posėdis turi įvykti ne vėliau kaip per 15 dienų po Seimo išrinkimo.",
+     "lt": "Pirmasis naujo Seimo posėdis turi įvykti ne vėliau kaip per 15 dienų po Seimo išrinkimo.",
+     "ru": "Первое заседание нового Сейма должно состояться не позднее чем через 15 дней после избрания Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "65",
+     "artsk": "V",
+     "sk": 5,
+     "num": {
+      "text": "Pirmasis naujo Seimo posėdis turi įvykti ne vėliau kaip per ___ dienų po Seimo išrinkimo.",
+      "answer": "15",
+      "options": [
+       "10",
+       "15",
+       "20",
+       "30"
+      ]
+     },
+     "cloze": {
+      "text": "Pirmasis naujo Seimo ___ turi įvykti ne vėliau kaip per 15 dienų po Seimo išrinkimo.",
+      "answer": "posėdis",
+      "lemma": "posėdis",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:151",
+     "lemma": "Seimo posėdžiams vadovauja Seimo Pirmininkas arba jo pavaduotojas.",
+     "lt": "Seimo posėdžiams vadovauja Seimo Pirmininkas arba jo pavaduotojas.",
+     "ru": "Заседаниями Сейма руководит Председатель Сейма или его заместитель.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "66",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "Seimo posėdžiams vadovauja Seimo Pirmininkas arba jo ___.",
+      "answer": "pavaduotojas",
+      "lemma": "pavaduoti",
+      "cat": "verb"
+     }
+    },
+    {
+     "key": "f:152",
+     "lemma": "Pirmąjį po rinkimų Seimo posėdį pradeda vyriausias pagal amžių Seimo narys.",
+     "lt": "Pirmąjį po rinkimų Seimo posėdį pradeda vyriausias pagal amžių Seimo narys.",
+     "ru": "Первое после выборов заседание Сейма открывает старейший по возрасту член Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "66",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "Pirmąjį po rinkimų Seimo posėdį pradeda vyriausias ___ amžių Seimo narys.",
+      "answer": "pagal",
+      "lemma": "pagal",
+      "cat": "other"
      }
     },
     {
@@ -11904,6 +12609,46 @@ window.KONST = {
      }
     },
     {
+     "key": "f:153",
+     "lemma": "Įstatymas laikomas priimtu, jeigu už jį balsavo dauguma posėdyje dalyvaujančių Seimo narių.",
+     "lt": "Įstatymas laikomas priimtu, jeigu už jį balsavo dauguma posėdyje dalyvaujančių Seimo narių.",
+     "ru": "Закон считается принятым, если за него проголосовало большинство участвующих в заседании членов Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "69",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "___ laikomas priimtu, jeigu už jį balsavo dauguma posėdyje dalyvaujančių Seimo narių.",
+      "answer": "Įstatymas",
+      "lemma": "įstatymas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:154",
+     "lemma": "Įstatymų nuostatos gali būti priimamos ir referendumu.",
+     "lt": "Įstatymų nuostatos gali būti priimamos ir referendumu.",
+     "ru": "Положения законов могут приниматься и референдумом.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "69",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "Įstatymų ___ gali būti priimamos ir referendumu.",
+      "answer": "nuostatos",
+      "lemma": "nuostata",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:53",
      "lemma": "Įstatymus pasirašo ir paskelbia Respublikos Prezidentas.",
      "lt": "Įstatymus pasirašo ir paskelbia Respublikos Prezidentas.",
@@ -11921,6 +12666,142 @@ window.KONST = {
       "answer": "Prezidentas",
       "lemma": "Prezidentas",
       "cat": "term"
+     }
+    },
+    {
+     "key": "f:155",
+     "lemma": "Prezidentas ne vėliau kaip per 10 dienų pasirašo Seimo priimtą įstatymą arba grąžina jį Seimui.",
+     "lt": "Prezidentas ne vėliau kaip per 10 dienų pasirašo Seimo priimtą įstatymą arba grąžina jį Seimui.",
+     "ru": "Президент не позднее чем через 10 дней подписывает принятый Сеймом закон или возвращает его Сейму.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "71",
+     "artsk": "V",
+     "sk": 5,
+     "num": {
+      "text": "Prezidentas ne vėliau kaip per ___ dienų pasirašo Seimo priimtą įstatymą arba grąžina jį Seimui.",
+      "answer": "10",
+      "options": [
+       "10",
+       "15",
+       "20",
+       "30"
+      ]
+     },
+     "cloze": {
+      "text": "___ ne vėliau kaip per 10 dienų pasirašo Seimo priimtą įstatymą arba grąžina jį Seimui.",
+      "answer": "Prezidentas",
+      "lemma": "Prezidentas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:156",
+     "lemma": "Referendumu priimtą įstatymą Prezidentas pasirašo ne vėliau kaip per 5 dienas.",
+     "lt": "Referendumu priimtą įstatymą Prezidentas pasirašo ne vėliau kaip per 5 dienas.",
+     "ru": "Принятый референдумом закон Президент подписывает не позднее чем через 5 дней.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "71",
+     "artsk": "V",
+     "sk": 5,
+     "num": {
+      "text": "Referendumu priimtą įstatymą Prezidentas pasirašo ne vėliau kaip per ___ dienas.",
+      "answer": "5",
+      "options": [
+       "3",
+       "4",
+       "5",
+       "6"
+      ]
+     },
+     "cloze": {
+      "text": "Referendumu priimtą įstatymą ___ pasirašo ne vėliau kaip per 5 dienas.",
+      "answer": "Prezidentas",
+      "lemma": "Prezidentas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:157",
+     "lemma": "Prezidento grąžintas įstatymas laikomas priimtu, jeigu už jį balsavo daugiau kaip 1/2 visų Seimo narių.",
+     "lt": "Prezidento grąžintas įstatymas laikomas priimtu, jeigu už jį balsavo daugiau kaip 1/2 visų Seimo narių.",
+     "ru": "Возвращённый Президентом закон считается принятым, если за него проголосовало более 1/2 всех членов Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "72",
+     "artsk": "V",
+     "sk": 5,
+     "num": {
+      "text": "Prezidento grąžintas įstatymas laikomas priimtu, jeigu už jį balsavo daugiau kaip ___ visų Seimo narių.",
+      "answer": "1/2",
+      "options": [
+       "1/3",
+       "1/2",
+       "3/5",
+       "2/3"
+      ]
+     },
+     "cloze": {
+      "text": "Prezidento grąžintas ___ laikomas priimtu, jeigu už jį balsavo daugiau kaip 1/2 visų Seimo narių.",
+      "answer": "įstatymas",
+      "lemma": "įstatymas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:158",
+     "lemma": "Piliečių skundus dėl pareigūnų piktnaudžiavimo tiria Seimo kontrolieriai.",
+     "lt": "Piliečių skundus dėl pareigūnų piktnaudžiavimo tiria Seimo kontrolieriai.",
+     "ru": "Жалобы граждан на злоупотребления должностных лиц расследуют контролёры Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "73",
+     "artsk": "V",
+     "sk": 5,
+     "num": null,
+     "cloze": {
+      "text": "Piliečių skundus dėl pareigūnų piktnaudžiavimo tiria Seimo ___.",
+      "answer": "kontrolieriai",
+      "lemma": "kontrolė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:159",
+     "lemma": "Seimas 3/5 visų narių balsų dauguma gali pašalinti Prezidentą iš pareigų apkaltos proceso tvarka.",
+     "lt": "Seimas 3/5 visų narių balsų dauguma gali pašalinti Prezidentą iš pareigų apkaltos proceso tvarka.",
+     "ru": "Сейм большинством в 3/5 голосов всех членов может отстранить Президента от должности в порядке импичмента.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "74",
+     "artsk": "V",
+     "sk": 5,
+     "num": {
+      "text": "Seimas ___ visų narių balsų dauguma gali pašalinti Prezidentą iš pareigų apkaltos proceso tvarka.",
+      "answer": "3/5",
+      "options": [
+       "1/2",
+       "3/5",
+       "2/3",
+       "3/4"
+      ]
+     },
+     "cloze": {
+      "text": "Seimas 3/5 visų narių balsų dauguma gali ___ Prezidentą iš pareigų apkaltos proceso tvarka.",
+      "answer": "pašalinti",
+      "lemma": "pašalinti",
+      "cat": "verb"
      }
     },
     {
@@ -12052,6 +12933,46 @@ window.KONST = {
      "cloze": null
     },
     {
+     "key": "f:160",
+     "lemma": "Eiliniai Prezidento rinkimai vykdomi paskutinį sekmadienį likus dviem mėnesiams iki kadencijos pabaigos.",
+     "lt": "Eiliniai Prezidento rinkimai vykdomi paskutinį sekmadienį likus dviem mėnesiams iki kadencijos pabaigos.",
+     "ru": "Очередные выборы Президента проводятся в последнее воскресенье за два месяца до окончания срока полномочий.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "80",
+     "artsk": "VI",
+     "sk": 6,
+     "num": null,
+     "cloze": {
+      "text": "Eiliniai Prezidento rinkimai vykdomi paskutinį sekmadienį likus dviem mėnesiams iki ___ pabaigos.",
+      "answer": "kadencijos",
+      "lemma": "kadencija",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:161",
+     "lemma": "Pakartotinis balsavimas dėl dviejų daugiausia balsų gavusių kandidatų į Prezidentus rengiamas po dviejų savaičių.",
+     "lt": "Pakartotinis balsavimas dėl dviejų daugiausia balsų gavusių kandidatų į Prezidentus rengiamas po dviejų savaičių.",
+     "ru": "Повторное голосование по двум кандидатам в Президенты, получившим больше всего голосов, проводится через две недели.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "81",
+     "artsk": "VI",
+     "sk": 6,
+     "num": null,
+     "cloze": {
+      "text": "Pakartotinis ___ dėl dviejų daugiausia balsų gavusių kandidatų į Prezidentus rengiamas po dviejų savaičių.",
+      "answer": "balsavimas",
+      "lemma": "balsavimas",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:60",
      "lemma": "Prezidentas prisiekia Tautai būti ištikimas Konstitucijai.",
      "lt": "Prezidentas prisiekia Tautai būti ištikimas Konstitucijai.",
@@ -12068,6 +12989,46 @@ window.KONST = {
       "text": "Prezidentas prisiekia Tautai būti ištikimas ___.",
       "answer": "Konstitucijai",
       "lemma": "Konstitucija",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:162",
+     "lemma": "Prezidentas negali būti Seimo nariu.",
+     "lt": "Prezidentas negali būti Seimo nariu.",
+     "ru": "Президент не может быть членом Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "83",
+     "artsk": "VI",
+     "sk": 6,
+     "num": null,
+     "cloze": {
+      "text": "___ negali būti Seimo nariu.",
+      "answer": "Prezidentas",
+      "lemma": "Prezidentas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:163",
+     "lemma": "Išrinktas Prezidentas turi sustabdyti savo veiklą politinėse partijose.",
+     "lt": "Išrinktas Prezidentas turi sustabdyti savo veiklą politinėse partijose.",
+     "ru": "Избранный Президент должен приостановить свою деятельность в политических партиях.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "83",
+     "artsk": "VI",
+     "sk": 6,
+     "num": null,
+     "cloze": {
+      "text": "Išrinktas ___ turi sustabdyti savo veiklą politinėse partijose.",
+      "answer": "Prezidentas",
+      "lemma": "Prezidentas",
       "cat": "term"
      }
     },
@@ -12148,6 +13109,66 @@ window.KONST = {
       "text": "Respublikos Prezidento asmuo ___.",
       "answer": "neliečiamas",
       "lemma": "neliečiamas",
+      "cat": "adj"
+     }
+    },
+    {
+     "key": "f:164",
+     "lemma": "Seimas, atsižvelgdamas į Konstitucinio Teismo išvadą, sprendžia, ar Prezidento sveikata leidžia jam eiti pareigas.",
+     "lt": "Seimas, atsižvelgdamas į Konstitucinio Teismo išvadą, sprendžia, ar Prezidento sveikata leidžia jam eiti pareigas.",
+     "ru": "Сейм с учётом заключения Конституционного суда решает, позволяет ли здоровье Президенту исполнять обязанности.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "88",
+     "artsk": "VI",
+     "sk": 6,
+     "num": null,
+     "cloze": {
+      "text": "Seimas, atsižvelgdamas į ___ Teismo išvadą, sprendžia, ar Prezidento sveikata leidžia jam eiti pareigas.",
+      "answer": "Konstitucinio",
+      "lemma": "konstitucinis",
+      "cat": "adj"
+     }
+    },
+    {
+     "key": "f:165",
+     "lemma": "Prezidentui mirus ar atsistatydinus, jo pareigas laikinai eina Seimo Pirmininkas.",
+     "lt": "Prezidentui mirus ar atsistatydinus, jo pareigas laikinai eina Seimo Pirmininkas.",
+     "ru": "В случае смерти или отставки Президента его обязанности временно исполняет Председатель Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "89",
+     "artsk": "VI",
+     "sk": 6,
+     "num": null,
+     "cloze": {
+      "text": "Prezidentui mirus ar atsistatydinus, jo pareigas ___ eina Seimo Pirmininkas.",
+      "answer": "laikinai",
+      "lemma": "laikinas",
+      "cat": "adj"
+     }
+    },
+    {
+     "key": "f:166",
+     "lemma": "Laikinai į užsienį išvykusį Prezidentą pavaduoja Seimo Pirmininkas.",
+     "lt": "Laikinai į užsienį išvykusį Prezidentą pavaduoja Seimo Pirmininkas.",
+     "ru": "Президента, временно выехавшего за границу, замещает Председатель Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "89",
+     "artsk": "VI",
+     "sk": 6,
+     "num": null,
+     "cloze": {
+      "text": "___ į užsienį išvykusį Prezidentą pavaduoja Seimo Pirmininkas.",
+      "answer": "Laikinai",
+      "lemma": "laikinas",
       "cat": "adj"
      }
     },
@@ -12252,6 +13273,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:167",
+     "lemma": "Vyriausybės nutarimus pasirašo Ministras Pirmininkas ir tos srities ministras.",
+     "lt": "Vyriausybės nutarimus pasirašo Ministras Pirmininkas ir tos srities ministras.",
+     "ru": "Постановления Правительства подписывают Премьер-министр и министр соответствующей сферы.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "95",
+     "artsk": "VII",
+     "sk": 7,
+     "num": null,
+     "cloze": {
+      "text": "Vyriausybės nutarimus pasirašo ___ ir tos srities ministras.",
+      "answer": "Ministras Pirmininkas",
+      "lemma": "Ministras Pirmininkas",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:70",
      "lemma": "Vyriausybė solidariai atsako Seimui už savo veiklą.",
      "lt": "Vyriausybė solidariai atsako Seimui už savo veiklą.",
@@ -12308,6 +13349,46 @@ window.KONST = {
       "text": "Ministras vadovauja ___.",
       "answer": "ministerijai",
       "lemma": "ministerija",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:168",
+     "lemma": "Ministras Pirmininkas ir ministrai negali dirbti privačiose įstaigose ar įmonėse.",
+     "lt": "Ministras Pirmininkas ir ministrai negali dirbti privačiose įstaigose ar įmonėse.",
+     "ru": "Премьер-министр и министры не могут работать в частных учреждениях или предприятиях.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "99",
+     "artsk": "VII",
+     "sk": 7,
+     "num": null,
+     "cloze": {
+      "text": "___ ir ministrai negali dirbti privačiose įstaigose ar įmonėse.",
+      "answer": "Ministras Pirmininkas",
+      "lemma": "Ministras Pirmininkas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:169",
+     "lemma": "Ministras Pirmininkas ir ministrai negali būti suimti be išankstinio Seimo sutikimo.",
+     "lt": "Ministras Pirmininkas ir ministrai negali būti suimti be išankstinio Seimo sutikimo.",
+     "ru": "Премьер-министр и министры не могут быть арестованы без предварительного согласия Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "100",
+     "artsk": "VII",
+     "sk": 7,
+     "num": null,
+     "cloze": {
+      "text": "___ ir ministrai negali būti suimti be išankstinio Seimo sutikimo.",
+      "answer": "Ministras Pirmininkas",
+      "lemma": "Ministras Pirmininkas",
       "cat": "term"
      }
     },
@@ -12530,6 +13611,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:170",
+     "lemma": "Konstitucinio Teismo teisėją Seimas gali pašalinti iš pareigų apkaltos proceso tvarka.",
+     "lt": "Konstitucinio Teismo teisėją Seimas gali pašalinti iš pareigų apkaltos proceso tvarka.",
+     "ru": "Судью Конституционного суда Сейм может отстранить от должности в порядке импичмента.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "108",
+     "artsk": "VIII",
+     "sk": 8,
+     "num": null,
+     "cloze": {
+      "text": "___ Teismo teisėją Seimas gali pašalinti iš pareigų apkaltos proceso tvarka.",
+      "answer": "Konstitucinio",
+      "lemma": "konstitucinis",
+      "cat": "adj"
+     }
+    },
+    {
      "key": "f:83",
      "lemma": "Teisingumą Lietuvoje vykdo tik teismai.",
      "lt": "Teisingumą Lietuvoje vykdo tik teismai.",
@@ -12590,6 +13691,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:171",
+     "lemma": "Jeigu įstatymas gali prieštarauti Konstitucijai, teisėjas sustabdo bylą ir kreipiasi į Konstitucinį Teismą.",
+     "lt": "Jeigu įstatymas gali prieštarauti Konstitucijai, teisėjas sustabdo bylą ir kreipiasi į Konstitucinį Teismą.",
+     "ru": "Если закон может противоречить Конституции, судья приостанавливает дело и обращается в Конституционный суд.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "110",
+     "artsk": "IX",
+     "sk": 9,
+     "num": null,
+     "cloze": {
+      "text": "Jeigu įstatymas gali prieštarauti ___, teisėjas sustabdo bylą ir kreipiasi į Konstitucinį Teismą.",
+      "answer": "Konstitucijai",
+      "lemma": "Konstitucija",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:86",
      "lemma": "Lietuvos teismai – Aukščiausiasis, apeliacinis, apygardų ir apylinkių teismai.",
      "lt": "Lietuvos teismai – Aukščiausiasis, apeliacinis, apygardų ir apylinkių teismai.",
@@ -12630,6 +13751,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:172",
+     "lemma": "Teisėjas negali dalyvauti politinių partijų veikloje.",
+     "lt": "Teisėjas negali dalyvauti politinių partijų veikloje.",
+     "ru": "Судья не может участвовать в деятельности политических партий.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "113",
+     "artsk": "IX",
+     "sk": 9,
+     "num": null,
+     "cloze": {
+      "text": "Teisėjas negali ___ politinių partijų veikloje.",
+      "answer": "dalyvauti",
+      "lemma": "dalyvauti",
+      "cat": "verb"
+     }
+    },
+    {
      "key": "f:88",
      "lemma": "Kišimasis į teisėjo ar teismo veiklą draudžiamas.",
      "lt": "Kišimasis į teisėjo ar teismo veiklą draudžiamas.",
@@ -12647,6 +13788,46 @@ window.KONST = {
       "answer": "Kišimasis",
       "lemma": "kišimasis",
       "cat": "term"
+     }
+    },
+    {
+     "key": "f:173",
+     "lemma": "Teisėjas atleidžiamas iš pareigų, kai savo poelgiu pažemina teisėjo vardą.",
+     "lt": "Teisėjas atleidžiamas iš pareigų, kai savo poelgiu pažemina teisėjo vardą.",
+     "ru": "Судью освобождают от должности, когда он своим поступком порочит звание судьи.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "115",
+     "artsk": "IX",
+     "sk": 9,
+     "num": null,
+     "cloze": {
+      "text": "___ atleidžiamas iš pareigų, kai savo poelgiu pažemina teisėjo vardą.",
+      "answer": "Teisėjas",
+      "lemma": "teisėjas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:174",
+     "lemma": "Aukščiausiojo Teismo teisėjus Seimas gali pašalinti iš pareigų apkaltos proceso tvarka.",
+     "lt": "Aukščiausiojo Teismo teisėjus Seimas gali pašalinti iš pareigų apkaltos proceso tvarka.",
+     "ru": "Судей Верховного суда Сейм может отстранить от должности в порядке импичмента.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "116",
+     "artsk": "IX",
+     "sk": 9,
+     "num": null,
+     "cloze": {
+      "text": "Aukščiausiojo Teismo teisėjus Seimas gali ___ iš pareigų apkaltos proceso tvarka.",
+      "answer": "pašalinti",
+      "lemma": "pašalinti",
+      "cat": "verb"
      }
     },
     {
@@ -12810,6 +13991,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:175",
+     "lemma": "Savivaldybių tarybos ir merai dėl savo teisių pažeidimo gali kreiptis į teismą.",
+     "lt": "Savivaldybių tarybos ir merai dėl savo teisių pažeidimo gali kreiptis į teismą.",
+     "ru": "Советы самоуправлений и мэры в случае нарушения их прав могут обращаться в суд.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "122",
+     "artsk": "X",
+     "sk": 10,
+     "num": null,
+     "cloze": {
+      "text": "___ tarybos ir merai dėl savo teisių pažeidimo gali kreiptis į teismą.",
+      "answer": "Savivaldybių",
+      "lemma": "savivaldybė",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:97",
      "lemma": "Seimas gali laikinai įvesti tiesioginį valdymą.",
      "lt": "Seimas gali laikinai įvesti tiesioginį valdymą.",
@@ -12827,6 +14028,26 @@ window.KONST = {
       "answer": "laikinai",
       "lemma": "laikinas",
       "cat": "adj"
+     }
+    },
+    {
+     "key": "f:176",
+     "lemma": "Savivaldybės tarybos ar mero aktai, pažeidžiantys piliečių teises, gali būti skundžiami teisme.",
+     "lt": "Savivaldybės tarybos ar mero aktai, pažeidžiantys piliečių teises, gali būti skundžiami teisme.",
+     "ru": "Акты совета самоуправления или мэра, нарушающие права граждан, могут быть обжалованы в суде.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "124",
+     "artsk": "X",
+     "sk": 10,
+     "num": null,
+     "cloze": {
+      "text": "___ tarybos ar mero aktai, pažeidžiantys piliečių teises, gali būti skundžiami teisme.",
+      "answer": "Savivaldybės",
+      "lemma": "savivaldybė",
+      "cat": "term"
      }
     },
     {
@@ -12886,6 +14107,26 @@ window.KONST = {
       "text": "___ biudžeto pajamos formuojamos iš mokesčių.",
       "answer": "Valstybės",
       "lemma": "valstybė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:177",
+     "lemma": "Sprendimus dėl valstybinės paskolos priima Seimas Vyriausybės siūlymu.",
+     "lt": "Sprendimus dėl valstybinės paskolos priima Seimas Vyriausybės siūlymu.",
+     "ru": "Решения о государственном займе принимает Сейм по предложению Правительства.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "128",
+     "artsk": "XI",
+     "sk": 11,
+     "num": null,
+     "cloze": {
+      "text": "Sprendimus dėl valstybinės paskolos priima Seimas ___ siūlymu.",
+      "answer": "Vyriausybės",
+      "lemma": "Vyriausybė",
       "cat": "term"
      }
     },
@@ -12955,6 +14196,35 @@ window.KONST = {
       "text": "___ biudžetą tvirtina Seimas įstatymu.",
       "answer": "Valstybės",
       "lemma": "valstybė",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:178",
+     "lemma": "Jeigu valstybės biudžetas laiku nepatvirtintas, kas mėnesį galima išleisti ne daugiau kaip 1/12 praėjusių metų išlaidų.",
+     "lt": "Jeigu valstybės biudžetas laiku nepatvirtintas, kas mėnesį galima išleisti ne daugiau kaip 1/12 praėjusių metų išlaidų.",
+     "ru": "Если государственный бюджет не утверждён вовремя, каждый месяц можно тратить не более 1/12 расходов прошлого года.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "132",
+     "artsk": "XI",
+     "sk": 11,
+     "num": {
+      "text": "Jeigu valstybės biudžetas laiku nepatvirtintas, kas mėnesį galima išleisti ne daugiau kaip ___ praėjusių metų išlaidų.",
+      "answer": "1/12",
+      "options": [
+       "1/12",
+       "1/10",
+       "1/6",
+       "1/4"
+      ]
+     },
+     "cloze": {
+      "text": "Jeigu valstybės ___ laiku nepatvirtintas, kas mėnesį galima išleisti ne daugiau kaip 1/12 praėjusių metų išlaidų.",
+      "answer": "biudžetas",
+      "lemma": "biudžetas",
       "cat": "term"
      }
     },
@@ -13059,6 +14329,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:179",
+     "lemma": "Lietuva dalyvauja tarptautinėse organizacijose, jeigu tai neprieštarauja valstybės interesams ir nepriklausomybei.",
+     "lt": "Lietuva dalyvauja tarptautinėse organizacijose, jeigu tai neprieštarauja valstybės interesams ir nepriklausomybei.",
+     "ru": "Литва участвует в международных организациях, если это не противоречит интересам государства и его независимости.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "136",
+     "artsk": "XIII",
+     "sk": 13,
+     "num": null,
+     "cloze": {
+      "text": "Lietuva dalyvauja tarptautinėse organizacijose, jeigu tai neprieštarauja valstybės interesams ir ___.",
+      "answer": "nepriklausomybei",
+      "lemma": "nepriklausomybė",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:109",
      "lemma": "Lietuvos teritorijoje negali būti masinio naikinimo ginklų ir užsienio karinių bazių.",
      "lt": "Lietuvos teritorijoje negali būti masinio naikinimo ginklų ir užsienio karinių bazių.",
@@ -13076,6 +14366,46 @@ window.KONST = {
       "answer": "teritorijoje",
       "lemma": "teritorija",
       "cat": "term"
+     }
+    },
+    {
+     "key": "f:180",
+     "lemma": "Lietuvos tarptautines sutartis ratifikuoja ar denonsuoja Seimas.",
+     "lt": "Lietuvos tarptautines sutartis ratifikuoja ar denonsuoja Seimas.",
+     "ru": "Международные договоры Литвы ратифицирует или денонсирует Сейм.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "138",
+     "artsk": "XIII",
+     "sk": 13,
+     "num": null,
+     "cloze": {
+      "text": "Lietuvos tarptautines ___ ratifikuoja ar denonsuoja Seimas.",
+      "answer": "sutartis",
+      "lemma": "sutartis",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:181",
+     "lemma": "Seimo ratifikuotos tarptautinės sutartys yra Lietuvos teisinės sistemos dalis.",
+     "lt": "Seimo ratifikuotos tarptautinės sutartys yra Lietuvos teisinės sistemos dalis.",
+     "ru": "Ратифицированные Сеймом международные договоры являются частью правовой системы Литвы.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "138",
+     "artsk": "XIII",
+     "sk": 13,
+     "num": null,
+     "cloze": {
+      "text": "Seimo ___ tarptautinės sutartys yra Lietuvos teisinės sistemos dalis.",
+      "answer": "ratifikuotos",
+      "lemma": "ratifikuoti",
+      "cat": "verb"
      }
     },
     {
@@ -13139,6 +14469,26 @@ window.KONST = {
      }
     },
     {
+     "key": "f:182",
+     "lemma": "Asmuo, atliekantis tikrąją karo tarnybą, negali būti Seimo nariu.",
+     "lt": "Asmuo, atliekantis tikrąją karo tarnybą, negali būti Seimo nariu.",
+     "ru": "Лицо, проходящее действительную военную службу, не может быть членом Сейма.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "141",
+     "artsk": "XIII",
+     "sk": 13,
+     "num": null,
+     "cloze": {
+      "text": "Asmuo, atliekantis tikrąją karo ___, negali būti Seimo nariu.",
+      "answer": "tarnybą",
+      "lemma": "tarnyba",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:113",
      "lemma": "Seimas įveda karo padėtį ir skelbia mobilizaciją.",
      "lt": "Seimas įveda karo padėtį ir skelbia mobilizaciją.",
@@ -13159,6 +14509,35 @@ window.KONST = {
      }
     },
     {
+     "key": "f:183",
+     "lemma": "Rinkimai, neįvykę dėl karo, skiriami ne vėliau kaip po 3 mėnesių karui pasibaigus.",
+     "lt": "Rinkimai, neįvykę dėl karo, skiriami ne vėliau kaip po 3 mėnesių karui pasibaigus.",
+     "ru": "Выборы, не состоявшиеся из-за войны, назначаются не позднее чем через 3 месяца после её окончания.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "143",
+     "artsk": "XIII",
+     "sk": 13,
+     "num": {
+      "text": "Rinkimai, neįvykę dėl karo, skiriami ne vėliau kaip po ___ mėnesių karui pasibaigus.",
+      "answer": "3",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "6"
+      ]
+     },
+     "cloze": {
+      "text": "___, neįvykę dėl karo, skiriami ne vėliau kaip po 3 mėnesių karui pasibaigus.",
+      "answer": "Rinkimai",
+      "lemma": "rinkimai",
+      "cat": "term"
+     }
+    },
+    {
      "key": "f:114",
      "lemma": "Seimas gali įvesti nepaprastąją padėtį iki šešių mėnesių.",
      "lt": "Seimas gali įvesti nepaprastąją padėtį iki šešių mėnesių.",
@@ -13175,6 +14554,46 @@ window.KONST = {
       "text": "___ gali įvesti nepaprastąją padėtį iki šešių mėnesių.",
       "answer": "Seimas",
       "lemma": "Seimas",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:184",
+     "lemma": "Įvedus karo ar nepaprastąją padėtį, kai kurios teisės ir laisvės gali būti laikinai apribotos.",
+     "lt": "Įvedus karo ar nepaprastąją padėtį, kai kurios teisės ir laisvės gali būti laikinai apribotos.",
+     "ru": "После введения военного или чрезвычайного положения некоторые права и свободы могут быть временно ограничены.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "145",
+     "artsk": "XIII",
+     "sk": 13,
+     "num": null,
+     "cloze": {
+      "text": "Įvedus karo ar nepaprastąją padėtį, kai kurios teisės ir laisvės gali būti ___ apribotos.",
+      "answer": "laikinai",
+      "lemma": "laikinas",
+      "cat": "adj"
+     }
+    },
+    {
+     "key": "f:185",
+     "lemma": "Valstybė globoja ir aprūpina karius, kurie eidami karo tarnybą neteko sveikatos.",
+     "lt": "Valstybė globoja ir aprūpina karius, kurie eidami karo tarnybą neteko sveikatos.",
+     "ru": "Государство опекает и обеспечивает военнослужащих, которые утратили здоровье на военной службе.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "146",
+     "artsk": "XIII",
+     "sk": 13,
+     "num": null,
+     "cloze": {
+      "text": "___ globoja ir aprūpina karius, kurie eidami karo tarnybą neteko sveikatos.",
+      "answer": "Valstybė",
+      "lemma": "valstybė",
       "cat": "term"
      }
     },
@@ -13283,6 +14702,66 @@ window.KONST = {
      "cloze": {
       "text": "Įstatymas dėl ___ keitimo įsigalioja ne anksčiau kaip po vieno mėnesio.",
       "answer": "Konstitucijos",
+      "lemma": "Konstitucija",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:186",
+     "lemma": "Konstitucinis aktas „Dėl Lietuvos Respublikos narystės Europos Sąjungoje“ yra sudedamoji Konstitucijos dalis.",
+     "lt": "Konstitucinis aktas „Dėl Lietuvos Respublikos narystės Europos Sąjungoje“ yra sudedamoji Konstitucijos dalis.",
+     "ru": "Конституционный акт «О членстве Литовской Республики в Европейском союзе» является составной частью Конституции.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "150",
+     "artsk": "XIV",
+     "sk": 14,
+     "num": null,
+     "cloze": {
+      "text": "___ aktas „Dėl Lietuvos Respublikos narystės Europos Sąjungoje“ yra sudedamoji Konstitucijos dalis.",
+      "answer": "Konstitucinis",
+      "lemma": "konstitucinis",
+      "cat": "adj"
+     }
+    },
+    {
+     "key": "f:187",
+     "lemma": "Lietuvos Respublikos Konstitucija priimta referendumu.",
+     "lt": "Lietuvos Respublikos Konstitucija priimta referendumu.",
+     "ru": "Конституция Литовской Республики принята на референдуме.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "151",
+     "artsk": "XIV",
+     "sk": 14,
+     "num": null,
+     "cloze": {
+      "text": "Lietuvos Respublikos ___ priimta referendumu.",
+      "answer": "Konstitucija",
+      "lemma": "Konstitucija",
+      "cat": "term"
+     }
+    },
+    {
+     "key": "f:188",
+     "lemma": "Kad Konstitucija įsigaliotų, jai turėjo pritarti daugiau kaip pusė visų piliečių, turinčių rinkimų teisę.",
+     "lt": "Kad Konstitucija įsigaliotų, jai turėjo pritarti daugiau kaip pusė visų piliečių, turinčių rinkimų teisę.",
+     "ru": "Чтобы Конституция вступила в силу, её должно было одобрить более половины всех граждан, имеющих избирательное право.",
+     "gram": "",
+     "syn": [],
+     "ex": "",
+     "exru": "",
+     "art": "151",
+     "artsk": "XIV",
+     "sk": 14,
+     "num": null,
+     "cloze": {
+      "text": "Kad ___ įsigaliotų, jai turėjo pritarti daugiau kaip pusė visų piliečių, turinčių rinkimų teisę.",
+      "answer": "Konstitucija",
       "lemma": "Konstitucija",
       "cat": "term"
      }
