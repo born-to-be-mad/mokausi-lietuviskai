@@ -1,9 +1,9 @@
 // Произношение: сначала записанный звук выбранного голоса — Ona (женский, по умолчанию: web/audio/*.mp3 по словарю
-// window.KONST_AUDIO из data/audio.js — генерирует scripts/tts.py) или Leonas (мужской: тот же файл в audio/leonas/;
+// window.KONST_AUDIO из data/audio.js — генерирует scripts/tts.py) или другого (Leonas: тот же файл в audio/leonas/;
 // нет записи — играет Ona); если записи нет совсем — литовский голос браузера (Web Speech API, напр. Microsoft
 // Ona/Leonas в Edge, тоже по выбору). На Mac браузеры литовского голоса не дают — там работают только записи.
-// Скорость и голос — общие для всего сайта (localStorage konst.speak.v1).
-// window.Speak: available() · say(text, {onend}) · stop() · rate (0.9 / 0.7) · voice ('ona' | 'leonas') · voices() ·
+// Скорость и голос — общие для всего сайта (localStorage konst.speak.v1); список голосов — Look.voices (look.js).
+// window.Speak: available() · say(text, {onend}) · stop() · rate (0.9 / 0.7) · voice (id) · voices() ·
 // voiceSelect() · onReady(cb) · icon() · button() · clean(text).
 (() => {
   'use strict';
@@ -12,7 +12,8 @@
   const REC = window.KONST_AUDIO || {};                 // текст (после clean) → путь к mp3 голоса Ona
   const hasRec = Object.keys(REC).length > 0;
   const RECORDED = window.KONST_VOICES || { ona: Object.keys(REC).length };   // голос → сколько фраз записано
-  const VOICES = { ona: ['Ona', 'синтетический женский голос'], leonas: ['Leonas', 'синтетический мужской голос'] };   // записи — Azure
+  const VOICES = window.Look.voices;                    // id → { n: имя, ru: какой голос, by: чей синтез }
+  const SOME = Object.fromEntries(Object.entries(window.KONST_SOME || {}).map(([v, a]) => [v, new Set(a)]));   // записан не целиком
   let voice = null, ready = false, player = null;
   const waiters = [];
   const prefs = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } })();
@@ -68,15 +69,20 @@
     // голоса на выбор: с записями — те, что записаны; без записей (только голос браузера) — оба имени
     voices: () => Object.keys(VOICES).filter(v => !hasRec || RECORDED[v] > 0),
     get voice() { return api.voices().includes(prefs.voice) ? prefs.voice : 'ona'; },
-    set voice(v) { prefs.voice = v; save(); if (synth) pickVoice(); },
-    // выпадающий список «Ona (женский голос) / Leonas (мужской голос)», связанный с настройкой; short — только имена
+    set voice(v) {
+      prefs.voice = v; save();
+      if (synth) pickVoice();
+      document.querySelectorAll('select[data-voicesel]').forEach(s => { s.value = api.voice; });   // выбрали в окне «Balsas»
+    },
+    // выпадающий список «Ona (женский голос) / Leonas (мужской голос) …», связанный с настройкой; short — только имена
     // (узкая панель чтения); один голос — null
     voiceSelect({ short = false } = {}) {
       const vs = api.voices();
       if (vs.length < 2) return null;
       const s = document.createElement('select');
-      s.title = 'Sintetinis balsas (синтетический голос Microsoft Azure; ударения иногда неточны)';
-      vs.forEach(v => s.add(new Option(short ? VOICES[v][0] : `${VOICES[v][0]} (${VOICES[v][1]})`, v)));
+      s.title = 'Sintetinis balsas (синтетический голос; ударения иногда неточны)';
+      s.dataset.voicesel = '';
+      vs.forEach(v => s.add(new Option(short ? VOICES[v].n : `${VOICES[v].n} (синтетический ${VOICES[v].ru} голос)`, v)));
       s.value = api.voice;
       s.addEventListener('change', () => { api.voice = s.value; api.stop(); });
       return s;
@@ -93,8 +99,9 @@
       const src = REC[clean(text)];
       if (!src) return speakVoice(text, opts);
       const voiceless = () => speakVoice(text, opts);
-      if (api.voice === 'leonas')                         // Leonas: тот же файл в audio/leonas/; нет его — Ona
-        return play(src.replace(/^audio\//, 'audio/leonas/'), opts, () => play(src, opts, voiceless));
+      const v = api.voice;                                // не Ona: тот же файл в папке голоса; нет его — Ona
+      if (v !== 'ona' && (!SOME[v] || SOME[v].has(src.slice(6, 14))))
+        return play(src.replace(/^audio\//, `audio/${v}/`), opts, () => play(src, opts, voiceless));
       return play(src, opts, voiceless);
     },
     // кнопка-динамик (SVG, без эмодзи)

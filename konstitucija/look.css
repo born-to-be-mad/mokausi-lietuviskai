@@ -142,6 +142,21 @@ a.artlink:hover { color: var(--accent); text-decoration-style: solid; }
   background: var(--card); color: var(--text); font: 400 1rem/1.4 var(--font-ui); resize: vertical; }
 .reportdlg .rep-l { display: block; margin-bottom: 12px; }
 .reportdlg .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* «Balsas» (Look.balsas): послушать и выбрать голос */
+.voicedlg { width: min(480px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); overflow: auto; }
+.voices { list-style: none; margin: 0 0 10px; padding: 0; }
+.voices li { display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--line); }
+.voices label { flex: 1; display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 0; cursor: pointer; }
+.voices input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
+.voices label .ru { display: block; font-size: .85rem; }
+.voices b { color: inherit; }
+.voices button { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 12px; border: 1px solid var(--accent);
+  border-radius: 10px; background: var(--card); color: var(--accent); font: 600 .9rem/1.2 var(--font-ui); cursor: pointer; }
+.voices button .ru { font-weight: 400; color: inherit; }
+.voices button.on { background: var(--accent); color: var(--bg); }
+.voicedlg .vph { font-weight: 400; font-size: .95rem; }
+.voicedlg .vnote { font-weight: 400; font-size: .85rem; }
+@media (max-width: 420px) { .voices button .ru { display: none; } }
 /* «Be interneto» (Look.offline): установка и озвучка по главам */
 .offdlg { width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); overflow: auto; }
 .offdlg .offst { font-weight: 400; padding: 8px 12px; border-radius: 10px; background: var(--bg); }

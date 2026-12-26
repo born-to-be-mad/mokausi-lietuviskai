@@ -230,8 +230,70 @@
     const s = document.createElement('script'); s.src = new URL('data/garsas.js', SELF).href;
     s.onload = () => ok(window.KONST_PACKS || []); s.onerror = no; document.head.append(s);
   });
-  const voice = () => { try { return (JSON.parse(localStorage.getItem('konst.speak.v1')) || {}).voice === 'leonas' ? 'leonas' : 'ona'; } catch { return 'ona'; } };
-  const fileUrl = (h, v) => new URL(`audio/${v === 'leonas' ? 'leonas/' : ''}${h}.mp3`, SELF).href;
+  // голоса озвучки (и для speak.js); в выборе — те, что записаны (KONST_VOICES: data/audio.js, data/garsas.js)
+  const VOICES = {
+    ona: { n: 'Ona', ru: 'женский', by: 'Microsoft Azure' },
+    leonas: { n: 'Leonas', ru: 'мужской', by: 'Microsoft Azure' },
+    kore: { n: 'Kore', ru: 'женский', by: 'Google Gemini' },
+  };
+  const SPEAK = 'konst.speak.v1';
+  const recorded = v => v in VOICES && (!window.KONST_VOICES || window.KONST_VOICES[v] > 0);
+  const speakPrefs = () => { try { return JSON.parse(localStorage.getItem(SPEAK)) || {}; } catch { return {}; } };
+  const voice = () => { const v = speakPrefs().voice; return recorded(v) ? v : 'ona'; };
+  // запись h голосом v; голос записан не целиком (KONST_SOME) и этой фразы у него нет — запись Ona
+  const fileUrl = (h, v) => {
+    const some = (window.KONST_SOME || {})[v];
+    return new URL(`audio/${v === 'ona' || (some && !some.includes(h.slice(0, 8))) ? '' : v + '/'}${h}.mp3`, SELF).href;
+  };
+  // «Balsas»: послушать одну и ту же фразу каждым голосом и выбрать; выбор — общий для сайта
+  async function balsas(btn) {
+    try { await loadPacks(); } catch { toast('Nėra ryšio.', 'нет связи — список голосов не загрузился', { alert: true }); return; }
+    const S = window.Speak, ph = window.KONST_SAMPLE, all = window.KONST_VOICES.ona;
+    if (S) S.stop();
+    const d = document.createElement('dialog');
+    d.className = 'confirm confirm-dlg voicedlg';
+    d.setAttribute('aria-labelledby', 'bal-h');
+    d.innerHTML = '<p id="bal-h">Balsas <span class="ru">голос озвучки — один для всего сайта</span></p><ul class="voices">'
+      + Object.keys(VOICES).filter(recorded).map(v => {
+        const { n, ru, by } = VOICES[v], k = window.KONST_VOICES[v];
+        return `<li><label><input type="radio" name="balsas" value="${v}"${v === voice() ? ' checked' : ''}>`
+          + `<span><b>${n}</b> <span class="ru">${ru}, ${by}${k < all ? `; пока записано ${k} из ${all} фраз, остальное читает Ona` : ''}</span></span></label>`
+          + `<button type="button" data-play="${v}" aria-label="Klausyti: ${n} (послушать)"><svg class="i" aria-hidden="true" focusable="false">`
+          + '<use href="#i-voice"/></svg>Klausyti <span class="ru">послушать</span></button></li>';
+      }).join('') + `</ul><p class="vph">«${esc(ph.lt)}» <span class="ru">${esc(ph.ru)}</span></p>`
+      + '<p class="vnote ru">Голоса синтетические: ударения иногда неточны.</p>'
+      + '<div class="confirm-btns"><button type="button" class="primary" data-x>Gerai <span class="ru">готово</span></button></div>';
+    let a = null;
+    const quiet = () => { if (a) { a.pause(); a = null; } d.querySelectorAll('.on').forEach(b => b.classList.remove('on')); };
+    const close = () => { quiet(); d.close(); d.remove(); if (btn && btn.isConnected) btn.focus({ preventScroll: true }); };
+    d.querySelector('[data-x]').addEventListener('click', close);
+    d.addEventListener('cancel', e => { e.preventDefault(); close(); });
+    d.addEventListener('change', e => {
+      const v = e.target.value;
+      if (S) S.voice = v;
+      else try { localStorage.setItem(SPEAK, JSON.stringify({ ...speakPrefs(), voice: v })); } catch { /* приватный режим */ }
+    });
+    d.addEventListener('click', e => {
+      const b = e.target.closest('[data-play]');
+      if (!b) return;
+      quiet();
+      const cur = a = new Audio(fileUrl(ph.f, b.dataset.play));
+      b.classList.add('on');
+      cur.onended = () => { if (a === cur) quiet(); };
+      cur.onerror = () => { if (a === cur) { quiet(); toast('Nepavyko paleisti.', 'запись не загрузилась — проверьте интернет', { alert: true }); } };
+      cur.play().catch(() => {});
+    });
+    document.body.append(d);
+    d.showModal();
+    (d.querySelector('input:checked') || d.querySelector('input')).focus();
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('[data-balsas]');
+    if (!b) return;
+    e.preventDefault();
+    document.getElementById('daugiau')?.hidePopover?.();
+    balsas(b);
+  });
   async function offline(btn) {
     const d = document.createElement('dialog');
     d.className = 'confirm confirm-dlg offdlg';
@@ -248,7 +310,7 @@
         : `<b>Įdiegti telefone</b> <span class="ru">установить как приложение: значок на экране, без адресной строки — `
           + (ios ? 'в Safari нажмите «Поделиться» → «На экран „Домой“».' : 'в меню браузера ⋮ — «Установить приложение» (или «Добавить на главный экран»).') + '</span>'
           + '<button type="button" class="primary" data-install hidden>Įdiegti <span class="ru">установить</span></button>'}</div>`
-      + `<p class="offh"><b>Garsas pagal skyrius</b> <span class="ru">озвучка по главам — скачайте нужные главы (голос ${voice() === 'leonas' ? 'Leonas' : 'Ona'})</span></p>`
+      + `<p class="offh"><b>Garsas pagal skyrius</b> <span class="ru">озвучка по главам — скачайте нужные главы (голос ${VOICES[voice()].n})</span></p>`
       + '<ul class="packs"><li class="ru">…</li></ul>'
       + '<div class="confirm-btns"><button type="button" data-x>Uždaryti <span class="ru">закрыть</span></button></div>';
     const close = () => { d.close(); d.remove(); if (btn && btn.isConnected) btn.focus({ preventScroll: true }); };
@@ -325,7 +387,7 @@
   // пара кнопок A− / A+ (экзамен рисует их сам: window.Look.zoomButtons())
   window.Look = {
     progress: { snapshot, restore },
-    backupBox, say, ask, toast, pop, track, days, week, todayLine, todayHtml, dayKey, report, offline, api: API,
+    backupBox, say, ask, toast, pop, track, days, week, todayLine, todayHtml, dayKey, report, offline, balsas, voices: VOICES, api: API,
     icon: name => `<svg class="i" aria-hidden="true" focusable="false"><use href="#i-${name}"/></svg>`,   // значки — спрайт страницы (web.py)
     iconEl(name) {
       const NS = 'http://www.w3.org/2000/svg', s = document.createElementNS(NS, 'svg'), u = document.createElementNS(NS, 'use');
